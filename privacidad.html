@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0F3B33">
 <title>Privacidad — Vex&amp;Co</title>
 <meta name="description" content="Política de privacidad de Vex&amp;Co.">
 <meta property="og:type" content="website">
@@ -14,339 +15,256 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.vexandco.com/media/og.png">
-<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1000 1000&#x27;&gt;&lt;rect width=&#x27;1000&#x27; height=&#x27;1000&#x27; fill=&#x27;%23111111&#x27;/&gt;&lt;g transform=&#x27;translate(150,850) scale(1,-1)&#x27;&gt;&lt;path fill=&#x27;%23D2461F&#x27; d=&#x27;M548 0 104 609V700H522V598H178L224 629L677 0ZM291 -6Q218 -6 161.5 22.0Q105 50 73.0 100.5Q41 151 41 219Q41 321 106.5 377.0Q172 433 283 433H315L321 351H296Q233 351 194.5 316.5Q156 282 156 222Q156 182 172.5 153.5Q189 125 220.0 110.0Q251 95 295 95Q344 95 383.0 115.0Q422 135 451.5 169.0Q481 203 501.0 245.5Q521 288 532.5 331.5Q544 375 547 414H652Q648 356 629.5 296.5Q611 237 579.0 183.0Q547 129 503.5 86.5Q460 44 406.5 19.0Q353 -6 291 -6Z&#x27;/&gt;&lt;/g&gt;&lt;/svg&gt;">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1000 1000&#x27;&gt;&lt;rect width=&#x27;1000&#x27; height=&#x27;1000&#x27; fill=&#x27;%230F3B33&#x27;/&gt;&lt;g transform=&#x27;translate(150,850) scale(1,-1)&#x27;&gt;&lt;path fill=&#x27;%23FF7A59&#x27; d=&#x27;M548 0 104 609V700H522V598H178L224 629L677 0ZM291 -6Q218 -6 161.5 22.0Q105 50 73.0 100.5Q41 151 41 219Q41 321 106.5 377.0Q172 433 283 433H315L321 351H296Q233 351 194.5 316.5Q156 282 156 222Q156 182 172.5 153.5Q189 125 220.0 110.0Q251 95 295 95Q344 95 383.0 115.0Q422 135 451.5 169.0Q481 203 501.0 245.5Q521 288 532.5 331.5Q544 375 547 414H652Q648 356 629.5 296.5Q611 237 579.0 183.0Q547 129 503.5 86.5Q460 44 406.5 19.0Q353 -6 291 -6Z&#x27;/&gt;&lt;/g&gt;&lt;/svg&gt;">
 <style>
 @font-face{font-family:"Host Grotesk";src:url(fonts/HostGrotesk-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Host Grotesk";src:url(fonts/HostGrotesk-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Host Grotesk";src:url(fonts/HostGrotesk-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"DM Mono";src:url(fonts/DMMono-400.woff2) format("woff2");font-weight:400;font-display:swap}
-:root{
-  --surface:#FFFFFF;--raised:#FFFFFF;--ink:#111111;--muted:#686A6E;--line:#E3E4E6;--dot:#D3D4D7;--accent:#D2461F;
-  --sans:"Host Grotesk",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace;
-  --s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;--s10:128px;
-}
-.oscuro{--surface:#111111;--raised:#2A2B2D;--ink:#FFFFFF;--muted:#9C9EA2;--line:#34363A;--dot:#34363A}
+@font-face{font-family:"Host Grotesk";src:url(fonts/HostGrotesk-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#0F3B33;--d:#0A2B25;--ink:#EFF5F1;--mut:#A9C4BA;--line:#2A574D;--s:#2C7A68;--a:#FF7A59;--on:#0B2B25;--sans:"Host Grotesk",system-ui,sans-serif;--e:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:#FFFFFF;color:#111111;font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
-p,h1,h2,h3,ul{margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;overflow-x:clip}
+p,h1,h2,h3,ul,figure{margin:0}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+img,video{max-width:100%}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+::selection{background:var(--ink);color:var(--bg)}
 .salto{position:absolute;left:-9999px}
-.salto:focus{left:16px;top:16px;background:#fff;color:#111;padding:8px 12px;z-index:10}
-.ancho{max-width:1200px;margin:0 auto;padding:0 var(--s7)}
-.oscuro{background:var(--surface);color:var(--ink)}
-.sec{padding:var(--s10) 0;background:var(--surface);color:var(--ink);border-top:1px solid var(--line)}
-.plano{background-image:radial-gradient(var(--dot) 1.1px,transparent 1.2px);background-size:18px 18px}
-.oscuro.plano{background-image:none}
-
-/* tipografía */
-.display{font-weight:600;font-size:clamp(40px,7.2vw,96px);line-height:1.0;letter-spacing:-0.03em}
-.h1{font-weight:600;font-size:clamp(30px,4vw,48px);line-height:1.05;letter-spacing:-0.025em;max-width:26ch}
-.h2{font-weight:600;font-size:32px;line-height:1.1;letter-spacing:-0.02em}
-h3{font-weight:600;font-size:22px;line-height:1.25;letter-spacing:-0.01em}
-.lead{font-size:20px;line-height:1.5;max-width:60ch}
+.salto:focus{left:16px;top:16px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:40}
+.ancho{max-width:1320px;margin:0 auto;padding:0 40px}
+.tono{color:var(--mut)}
 .small{font-size:14px;line-height:1.5}
-.nota,.dato{font-family:var(--mono);font-size:13px;line-height:1.5;color:var(--muted);letter-spacing:.02em;text-transform:uppercase}
-.tono{color:var(--muted)}
-.fuerte{font-weight:500}
-.amp{color:var(--accent)}
-.sec .nota:first-child{margin-bottom:var(--s5)}
-.sec .h1{margin-bottom:var(--s8)}
-.sec p{max-width:68ch}
-
-/* cabecera */
-.cab{position:relative;z-index:2}
-.cab-in{display:flex;align-items:center;justify-content:space-between;padding-top:var(--s6);padding-bottom:var(--s6)}
-.logo{display:block;height:22px;width:auto}
-nav{display:flex;align-items:center;gap:var(--s6);font-size:14px}
-.enlace{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color 240ms cubic-bezier(.2,.7,.2,1)}
+.nota,.dato{font-size:14px;line-height:1.5;color:var(--mut)}
+.lead{font-size:20px;line-height:1.5;max-width:60ch}
+h2,.h1{font-weight:600;font-size:clamp(30px,4.2vw,60px);line-height:1.02;letter-spacing:-.035em}
+h3{font-weight:600;font-size:22px;line-height:1.25;letter-spacing:-.01em}
+.enlace{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .24s var(--e)}
 .enlace:hover{border-color:var(--ink)}
-.idioma{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:13px;color:var(--muted)}
-.idioma button{background:none;border:0;padding:4px 2px;font:inherit;color:var(--muted);cursor:pointer}
-.idioma button[aria-pressed="true"]{color:var(--ink)}
+.boton{display:inline-block;background:var(--a);color:var(--on);font-weight:600;font-size:17px;line-height:1.3;padding:16px 24px;border-radius:4px;text-decoration:none;transition:transform .2s var(--e)}
+.boton:hover{transform:translateY(-2px)}
+.boton.chico{padding:10px 16px;font-size:15px}
 
-/* portada */
-.hero{padding:var(--s9) 0 var(--s10)}
-.hero .nota{margin-bottom:var(--s6)}
-.hero .lead{margin-top:var(--s7);color:var(--muted)}
-.datos{list-style:none;padding:var(--s5) 0 0;margin-top:var(--s8);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:var(--s3) var(--s7);font-family:var(--mono);font-size:13px;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
-
-/* rejillas */
-.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.dos{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.celda,.persona,.trabajo{background:var(--raised);padding:var(--s6)}
-.celda .nota{margin-bottom:var(--s7)}
-.celda .h2{margin-bottom:var(--s4)}
-.celda .fuerte{margin-bottom:var(--s3)}
-.celda p:last-child{color:var(--muted)}
-
-.filas{border-top:1px solid var(--ink)}
-.fila{display:grid;grid-template-columns:1fr 2fr;gap:var(--s6);padding:var(--s6) 0;border-bottom:1px solid var(--line);align-items:baseline}
-.fila p{color:var(--muted);font-size:18px}
-
-.producto{padding:var(--s7) var(--s6) var(--s6);display:flex;flex-direction:column;gap:var(--s5);min-height:300px;color:#111111}
-.plogo{display:block;height:44px;width:auto;align-self:flex-start;margin-bottom:var(--s4)}
-.producto p{font-size:18px;max-width:34ch}
-.producto .sello{margin-top:auto;max-width:none;font-family:var(--mono);font-size:12px;letter-spacing:.02em;text-transform:uppercase;color:#686A6E}
-.cierre{margin-top:var(--s8)}
-
-.persona{display:flex;flex-direction:column;gap:var(--s3)}
-.persona .nota{margin-bottom:var(--s5)}
-.persona h3{font-size:32px;line-height:1.1;letter-spacing:-0.02em}
-.persona.menor h3{font-size:22px;line-height:1.25;letter-spacing:-0.01em}
-.persona .exp{font-family:var(--mono);font-size:13px;color:var(--muted)}
-.persona .enlace{align-self:flex-start;margin-top:var(--s4);font-size:14px}
-.co{margin-top:var(--s9)}
-.co .h1{margin-bottom:var(--s4);max-width:28ch}
-.co .lead{margin-bottom:var(--s7);color:var(--muted)}
-
-.trabajos{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:auto auto;gap:1px;background:var(--line);border:1px solid var(--line)}
-.trabajo{display:flex;flex-direction:column;gap:var(--s3)}
-.trabajo.grande{grid-row:1 / span 2}
-.trabajo p{color:var(--muted)}
-.cifra{font-weight:600;font-size:clamp(72px,11vw,144px);line-height:.95;letter-spacing:-0.04em;color:var(--accent)!important;margin-top:auto;padding-top:var(--s7)}
-
-/* contacto */
-.cta{border-top:0}
-.cta .display{margin-bottom:var(--s6);font-size:clamp(40px,6vw,80px)}
-.cta .lead{color:var(--muted)}
-.cota{margin:var(--s8) 0 var(--s7);max-width:720px}
-.cota-linea{height:1px;background:var(--muted);position:relative}
-.cota-linea::before,.cota-linea::after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:var(--muted)}
-.cota-linea::before{left:0}.cota-linea::after{right:0}
-.cota-pie{display:flex;justify-content:space-between;padding-top:var(--s4);font-size:14px}
-.cota-pie .der{text-align:right}
-.boton{display:inline-block;padding:var(--s4) var(--s5);border:1px solid var(--ink);text-decoration:none;font-weight:500;font-size:18px;transition:background 240ms cubic-bezier(.2,.7,.2,1),color 240ms cubic-bezier(.2,.7,.2,1)}
-.boton:hover{background:var(--ink);color:var(--surface)}
-.cta .small{margin-top:var(--s5)}
-
-.pie{border-top:1px solid var(--line);padding:var(--s7) 0}
-.pie-in{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s4) var(--s7)}
-.pie .small{color:var(--muted)}
-.pie .dato{margin-left:auto}
-
-/* entrada */
-
-.js .entra.visto{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .entra{opacity:1;transform:none;transition:none}}
-
-@media (max-width:860px){
-  .ancho{padding:0 var(--s5)}
-  .sec{padding:var(--s9) 0}
-  .hero{padding:var(--s8) 0 var(--s9)}
-  .tres,.dos,.trabajos{grid-template-columns:1fr}
-  .trabajo.grande{grid-row:auto}
-  .fila{grid-template-columns:1fr;gap:var(--s3)}
-  .sec .h1{margin-bottom:var(--s7)}
-  .lead{font-size:18px}
-  .pie .dato{margin-left:0}
-  nav{gap:var(--s5)}
-}
-
-/* notas */
-.cab.claro{background:#FFFFFF;border-bottom:1px solid var(--line)}
-.pag{padding:var(--s9) 0 var(--s10);background:var(--surface)}
-.pag .nota:first-child{margin-bottom:var(--s5)}
-.pag .h1{margin-bottom:var(--s5)}
-.pag>.ancho>.lead{color:var(--muted);margin-bottom:var(--s8)}
-.lista{border-top:1px solid var(--ink)}
-.item{display:grid;grid-template-columns:180px 1fr auto;gap:var(--s6);padding:var(--s6) 0;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none}
-.item h3{font-size:26px;line-height:1.15;letter-spacing:-0.015em;margin-bottom:var(--s2)}
-.item p{color:var(--muted);max-width:60ch}
-.item .ir{font-size:22px;transition:transform 240ms cubic-bezier(.2,.7,.2,1)}
-.item:hover .ir{transform:translateX(6px)}
-.art{max-width:720px}
-.art .meta{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5);margin-bottom:var(--s6)}
-.art h1{font-weight:600;font-size:clamp(34px,5vw,60px);line-height:1.03;letter-spacing:-0.03em;margin-bottom:var(--s6)}
-.art .lead{margin-bottom:var(--s8);color:var(--muted)}
-.art h2{font-weight:600;font-size:26px;line-height:1.2;letter-spacing:-0.015em;margin:var(--s8) 0 var(--s4)}
-.art p{font-size:18px;line-height:1.6;margin-bottom:var(--s5);max-width:66ch}
-.art .cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:var(--s7) 0}
-.art .cifras div{background:var(--raised);padding:var(--s5)}
-.art .cifras b{display:block;font-weight:600;font-size:40px;line-height:1;letter-spacing:-0.03em;margin-bottom:var(--s2)}
-.art .cifras div:last-child b{color:var(--accent)}
-.art .cifras span{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.02em;color:var(--muted)}
-.art .firma{margin-top:var(--s8);padding-top:var(--s5);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:var(--s4) var(--s6);align-items:center;font-size:14px}
-.sec .mas{display:inline-block;margin-top:var(--s6);font-size:16px}
-@media (max-width:860px){
-  .item{grid-template-columns:1fr;gap:var(--s2)}
-  .item .ir{display:none}
-  .art .cifras{grid-template-columns:repeat(2,1fr)}
-  .pag{padding:var(--s8) 0 var(--s9)}
-}
-
-/* demo PrevenMet */
-.demo{border:1px solid var(--line);background:var(--raised);padding:var(--s6);margin:var(--s7) 0}
-.demo>.nota{margin-bottom:var(--s5)}
-.demo-in{display:grid;grid-template-columns:230px 1fr;gap:var(--s6);align-items:start}
-.demo-tabs button{display:block;width:100%;text-align:left;padding:13px 0;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:16px;color:var(--muted);cursor:pointer;transition:color 240ms cubic-bezier(.2,.7,.2,1)}
-.demo-tabs button:first-child{border-top:1px solid var(--ink)}
-.demo-tabs button:hover{color:var(--ink)}
-.demo-tabs button[aria-selected=true]{color:var(--ink);font-weight:600}
-.demo-tabs button[aria-selected=true]::after{content:"→";float:right}
-.demo-tel{background:#111111;color:#FFFFFF;padding:var(--s5);min-height:300px}
-.demo-top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.02em;color:#9C9EA2;padding-bottom:var(--s4);border-bottom:1px solid #34363A}
-.demo-top span:first-child{color:#FFFFFF}
-.art .demo .alerta{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.02em;color:#9C9EA2;margin:var(--s4) 0 0;line-height:1.5}
-.demo-p{animation:demoin 240ms cubic-bezier(.2,.7,.2,1)}
-@keyframes demoin{from{opacity:0;transform:translateY(8px)}}
-.art .demo .burb{background:#2A2B2D;padding:var(--s5);font-size:18px;line-height:1.5;margin:var(--s4) 0;max-width:none}
-.art .demo .evita{font-size:15px;color:#FFFFFF;margin:0;font-weight:600}
-.art .llamada{margin-top:var(--s8);font-size:22px;font-weight:600;letter-spacing:-0.01em}
-@media (max-width:860px){.demo-in{grid-template-columns:1fr}.demo{padding:var(--s5)}.demo-tel{min-height:0}}
-@media (prefers-reduced-motion:reduce){.demo-p{animation:none}}
-
-/* trabajos v2 + vídeo */
-.trabajos.tres-t{grid-template-columns:repeat(3,1fr);grid-template-rows:auto}
-.trabajo .gran,.trabajo .cifra{font-weight:600;font-size:40px;line-height:1.05;letter-spacing:-0.03em;color:var(--ink);margin:var(--s3) 0}
-.trabajo .cifra{color:var(--accent);padding-top:0}
-.trabajo .enlace{margin-top:auto;align-self:flex-start;font-size:15px}
-.trabajo h3.nota{font-weight:400}
-.art .video{margin:var(--s7) 0 0}
-.art .video video{display:block;width:100%;aspect-ratio:16/9;background:#111111}
-.art .video figcaption{margin-top:var(--s3)}
-@media (max-width:860px){.trabajos.tres-t{grid-template-columns:1fr}}
-
-.trabajo .marca{height:56px;display:flex;align-items:center;margin-bottom:var(--s3)}
-.trabajo .marca img{display:block;width:auto}
-
-/* portada C: plano vivo */
-.hero.vivo{position:relative;overflow:hidden;background:#FFFFFF;color:#111111;padding:var(--s8) 0 var(--s9)}
-.hero.vivo canvas{position:absolute;inset:0;width:100%;height:100%}
-.hero.vivo .ancho{position:relative}
-.hero.vivo .display{font-size:clamp(40px,6.3vw,92px)}
-.hero.vivo .gira{display:inline-block;color:var(--accent)}
-.hero.vivo .gira.cambia{animation:demoin 240ms cubic-bezier(.2,.7,.2,1)}
-.hero.vivo .amp{display:inline-block;font-weight:700;transform-origin:50% 55%;animation:bisagra 6s cubic-bezier(.2,.7,.2,1) infinite}
-@keyframes bisagra{0%,40%{transform:rotate(0)}50%,90%{transform:rotate(-12deg) scale(1.12)}100%{transform:rotate(0)}}
-.hero.vivo .lead{color:#2A2B2D;max-width:46ch;margin:var(--s7) 0}
-.boton{display:inline-block;padding:16px 24px;font-size:17px;font-weight:600;text-decoration:none;background:#111111;color:#FFFFFF;transition:background 240ms cubic-bezier(.2,.7,.2,1)}
-.boton:hover{background:var(--accent)}
-.cotas{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s7);margin-top:var(--s9)}
-.cota{position:relative;padding-top:var(--s4);font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.02em;color:var(--muted)}
-.cota::before{content:"";position:absolute;top:0;left:0;height:1px;background:#111111;width:100%;transform-origin:left;animation:traza 1.2s cubic-bezier(.2,.7,.2,1) both}
-.cota::after{content:"";position:absolute;top:-4px;left:0;width:1px;height:9px;background:#111111}
-.cota:nth-child(2)::before{animation-delay:.2s}.cota:nth-child(3)::before{animation-delay:.4s}
-@keyframes traza{from{transform:scaleX(0)}}
-.cota b{display:block;font-family:var(--sans,inherit);font-weight:600;font-size:clamp(48px,6vw,88px);letter-spacing:-0.04em;line-height:1;color:#111111;text-transform:none;margin-bottom:var(--s2)}
-/* fotos */
-.persona.confoto{flex-direction:row;gap:var(--s6);align-items:stretch}
-.persona.confoto .txt{display:flex;flex-direction:column;gap:var(--s3);flex:1}
-.persona .foto{flex:0 0 38%;aspect-ratio:4/5;background:var(--surface);overflow:hidden;align-self:flex-start}
-.persona .foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.05);transition:filter 240ms cubic-bezier(.2,.7,.2,1)}
-.persona.confoto:hover .foto img{filter:none}
-.persona .foto.falta{display:flex;flex-direction:column;justify-content:space-between;padding:var(--s4);background-image:radial-gradient(var(--dot) 1.1px,transparent 1.2px);background-size:18px 18px;border:1px solid var(--line)}
-.persona .foto .ini{font-weight:600;font-size:56px;letter-spacing:-0.04em;line-height:1;color:var(--accent)}
-@media (max-width:860px){.cotas{grid-template-columns:1fr;gap:var(--s6);margin-top:var(--s8)}.persona.confoto{flex-direction:column}.persona .foto{flex:none;width:60%}}
-@media (prefers-reduced-motion:reduce){.hero.vivo .amp,.cota::before{animation:none}}
-
-/* fotos de ambiente */
-.celda.confoto{padding:0;display:flex;flex-direction:column}
-.celda.confoto>:not(.cfoto){margin-left:var(--s6);margin-right:var(--s6)}
-.celda.confoto>.nota{margin-top:var(--s6)}
-.celda.confoto>p:last-child{margin-bottom:var(--s6)}
-.cfoto{aspect-ratio:3/2;overflow:hidden;background:#111}
-.cfoto img,.franja img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(.35) saturate(.8) contrast(1.05);transition:filter 600ms cubic-bezier(.2,.7,.2,1),transform 1200ms cubic-bezier(.2,.7,.2,1)}
-.celda.confoto:hover .cfoto img{filter:none;transform:scale(1.03)}
-.franja{margin:0;position:relative;height:min(52vw,520px);overflow:hidden;background:#111;border-top:1px solid var(--line)}
-.franja img{filter:grayscale(.35) saturate(.8) contrast(1.05)}
-.franja:hover img{filter:none}
-.franja figcaption{position:absolute;left:var(--s7);bottom:var(--s5);color:#FFFFFF}
-.franja::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(17,17,17,.55));pointer-events:none}
-.franja figcaption{z-index:1}
-@media (max-width:860px){.franja{height:64vw}.franja figcaption{left:var(--s5)}}
-
-/* legales */
-.pie .legales{flex-basis:100%;display:flex;gap:var(--s5);font-size:13px;color:var(--muted);margin:0}
-.legal h2{font-size:22px}
-.legal p{font-size:16px}
-.legal .ficha{border:1px solid var(--line);background:var(--raised);padding:var(--s5);margin:var(--s6) 0}
-.legal .ficha p{margin:0 0 var(--s4);font-size:15px}
-.legal .ficha p:last-child{margin:0}
-
-/* ---- ritmo: menos aire entre secciones ---- */
-.sec{padding:72px 0}
-.sec .h1{margin-bottom:40px}
-.hero.vivo{padding:var(--s7) 0 var(--s8)}
-.cotas{margin-top:56px}
-.cta.sec{padding:88px 0}
-@media (max-width:860px){.sec{padding:52px 0}.sec .h1{margin-bottom:28px}.cotas{margin-top:40px}.cta.sec{padding:64px 0}}
-
-/* ---- movimiento ---- */
-.avance{position:fixed;top:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:30;pointer-events:none}
-.mov .cab{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform 420ms cubic-bezier(.2,.7,.2,1),box-shadow 420ms}
-.mov .cab .cab-in{transition:padding 420ms cubic-bezier(.2,.7,.2,1)}
+/* cabecera y pie */
+.cab{position:relative;z-index:20;background:var(--bg)}
+.cab-in{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+.logo{display:block;height:22px;width:auto}
+nav{display:flex;align-items:center;gap:28px;font-size:15px}
+nav .enlace{border-color:transparent;color:var(--mut);transition:color .24s var(--e),border-color .24s var(--e)}
+nav .enlace:hover{color:var(--ink);border-color:var(--ink)}
+.idioma{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.idioma button{background:none;border:0;padding:4px 2px;font:inherit;color:var(--mut);cursor:pointer}
+.idioma button[aria-pressed="true"]{color:var(--ink);font-weight:600}
+.mov .cab{position:sticky;top:0;transition:transform .42s var(--e),box-shadow .42s}
+.mov .cab .cab-in{transition:padding .42s var(--e)}
 .mov .cab.chica .cab-in{padding-top:14px;padding-bottom:14px}
 .mov .cab.chica{box-shadow:0 1px 0 var(--line)}
 .mov .cab.fuera{transform:translateY(-100%)}
-.mov .entra{opacity:1;transform:none}
-.mov .mv{opacity:0;transform:translateY(34px);transition:opacity 800ms cubic-bezier(.2,.7,.2,1),transform 800ms cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms)}
-.mov .mv.on{opacity:1;transform:none}
-.mov .h1.mv{transform:translateY(44px)}
-.mov .h1.mv.on{transform:none}
-.mov .mv .cfoto img,.mov .mv.franja img{clip-path:inset(0 0 100% 0);transform:scale(1.18)}
-.mov .mv .cfoto img{transition:clip-path 1100ms cubic-bezier(.2,.7,.2,1),transform 1600ms cubic-bezier(.2,.7,.2,1),filter 600ms cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms + 120ms)}
-.mov .mv.on .cfoto img{clip-path:inset(0);transform:scale(1)}
-.mov .celda.confoto.mv.on:hover .cfoto img{transform:scale(1.06);transition-delay:0ms}
-.mov .franja.mv{opacity:1;transform:none}
-.mov .franja.mv img{height:124%;transition:clip-path 1300ms cubic-bezier(.2,.7,.2,1),filter 600ms}
-.mov .franja.mv.on img{clip-path:inset(0);transform:translate3d(0,var(--py,0px),0) scale(1)}
-/* trazo de óxido al pasar el cursor */
-.celda,.trabajo,.persona{position:relative}
-.celda::after,.trabajo::after,.persona::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 520ms cubic-bezier(.2,.7,.2,1);z-index:2}
-.celda:hover::after,.trabajo:hover::after,.persona:hover::after{transform:scaleX(1)}
-.boton{transition:background 240ms cubic-bezier(.2,.7,.2,1),transform 320ms cubic-bezier(.2,.7,.2,1)}
-.boton:hover{transform:translateX(6px)}
-/* cinta */
-.cinta{overflow:hidden;border-top:1px solid var(--line);background:#111;color:#FFFFFF;padding:18px 0;white-space:nowrap}
-.cinta-in{display:inline-flex;gap:0;animation:cinta 38s linear infinite;will-change:transform}
-.cinta:hover .cinta-in{animation-play-state:paused}
-.cinta-in{font-weight:600;font-size:clamp(22px,2.6vw,34px);letter-spacing:-0.02em;align-items:baseline}
-.cinta span{padding:0 22px}
-.cinta i{font-style:normal;color:var(--accent);font-weight:700}
-@keyframes cinta{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.cinta-in{animation:none}.mov .mv,.mov .mv .cfoto img,.mov .franja.mv img{opacity:1;transform:none;clip-path:none;transition:none}}
+.avance{position:fixed;top:0;left:0;right:0;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;z-index:30;pointer-events:none}
+.pie{background:var(--d);border-top:1px solid var(--line);padding:48px 0}
+.pie-in{display:flex;flex-wrap:wrap;align-items:center;gap:16px 48px}
+.pie .small{color:var(--mut)}
+.pie .dato{margin-left:auto}
+.pie .legales{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;color:var(--mut);margin:0}
 
-/* enlace al sitio del producto */
-.producto .ppie{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap}
-.producto .ppie .sello{margin-top:0}
-.producto .sitio{font-weight:600;font-size:17px;color:#111111;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px}
-.producto .sitio span{display:inline-block;transition:transform 320ms cubic-bezier(.2,.7,.2,1)}
-.producto .sitio:hover span{transform:translate(3px,-3px)}
-.producto::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 520ms cubic-bezier(.2,.7,.2,1)}
-.producto{position:relative}
-.producto:hover::after{transform:scaleX(1)}
+/* portada */
+.hero{padding:20px 0 0}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:stretch}
+.hero .txt{container-type:inline-size;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:24px 0}
+.hero h1{font-weight:600;font-size:clamp(30px,4.9vw,92px);font-size:clamp(30px,10cqw,92px);line-height:.96;letter-spacing:-.035em}
+.hero h1>span{display:block}
+.hero h1>.caja{display:inline-block;background:var(--ink);color:var(--bg);padding:.02em .14em .08em;border-radius:4px;white-space:nowrap;margin-top:.08em}
+.caja::after{content:"";display:inline-block;width:.06em;height:.78em;margin-left:.06em;background:currentColor;vertical-align:-.04em;animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.hero .lead{margin-top:30px;font-size:clamp(18px,1.5vw,21px);max-width:40ch;color:var(--mut)}
+.hero .lead b{color:var(--ink);font-weight:600}
+.hero .boton{margin-top:32px;align-self:flex-start}
+.film{position:relative;background:var(--d);border-radius:6px;overflow:hidden;min-height:min(68vh,600px)}
+.film canvas{position:absolute;inset:0;width:100%;height:100%}
+.film .cap{position:absolute;left:28px;right:28px;bottom:26px;transition:opacity .5s}
+.film .n{font-weight:600;font-size:clamp(64px,8.5vw,136px);line-height:.9;letter-spacing:-.04em}
+.film .t{margin-top:10px;font-size:18px;line-height:1.35;max-width:30ch;color:var(--mut)}
+.film .de{position:absolute;left:28px;top:40px;font-size:14px;color:var(--mut)}
+.film .pg{position:absolute;left:28px;top:24px;display:flex;gap:6px}
+.film .pg i{width:26px;height:3px;background:var(--mut);opacity:.35;border-radius:2px;transition:opacity .4s}
+.film .pg i.on{opacity:1;background:var(--ink)}
+.suelo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border-top:1px solid var(--ink)}
+.suelo a{padding:18px 24px 22px 0;border-right:1px solid var(--line);margin-right:24px;display:block;text-decoration:none}
+.suelo a:last-child{border:0;margin:0}
+.suelo small{display:block;font-size:14px;color:var(--mut)}
+.suelo b{display:block;margin-top:6px;font-weight:600;font-size:19px;line-height:1.25;letter-spacing:-.01em}
+.suelo a:hover b{text-decoration:underline;text-underline-offset:4px}
 
+/* secciones */
+.sec{padding:110px 0}
+.sec+.sec{padding-top:0}
+.sec h2{margin-bottom:48px;max-width:22ch}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.que article{border-top:1px solid var(--ink);padding-top:22px}
+.que h3{font-size:clamp(34px,4vw,58px);letter-spacing:-.035em;line-height:1;margin-bottom:22px}
+.que .fuerte{font-weight:600;font-size:19px;line-height:1.35;margin-bottom:8px}
+.que article p:last-child{color:var(--mut)}
+.trabajos{border-top:1px solid var(--ink)}
+.trabajo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:56px;align-items:end;padding:44px 0;border-bottom:1px solid var(--line)}
+.trabajo .marca{height:44px;display:flex;align-items:center;margin-bottom:20px;font-size:15px;font-weight:400;letter-spacing:0;color:var(--mut)}
+.trabajo .marca img{display:block;width:auto;filter:brightness(0) invert(1);opacity:.92}
+.trabajo .gran{font-weight:600;font-size:clamp(40px,5.6vw,84px);line-height:.98;letter-spacing:-.04em}
+.trabajo .t-der{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.trabajo .t-der p{font-size:18px;color:var(--mut);max-width:46ch}
 
-/* limpieza dic 2026: sin rejilla, sin apariciones, trabajos en filas */
-.sec.plano{background:#F5F6F7;background-image:none}
-.celda.confoto>.h2{margin-top:var(--s6)}
-.celda.confoto:hover .cfoto img{transform:scale(1.06)}
-.item{grid-template-columns:180px 1fr}
+/* vídeo y productos */
+.cine{background:var(--d);padding:96px 0}
+.cine-cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;padding-bottom:44px}
+.cine-cab p{font-size:19px;line-height:1.5;color:var(--mut);max-width:42ch}
+.marco{position:relative;overflow:hidden;border-radius:6px;background:#000;max-width:calc(70vh*16/9);margin:0 auto}
+.marco video{display:block;width:100%;aspect-ratio:16/9}
+.son{all:unset;cursor:pointer;position:absolute;right:16px;top:16px;background:var(--a);color:var(--on);font-weight:600;font-size:15px;line-height:1.3;padding:10px 14px;border-radius:4px}
+.son:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.son[hidden]{display:none}
+.prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:72px}
+.producto{border-top:1px solid var(--line);padding-top:26px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.plogo{display:block;height:34px;width:auto}
+.plogo [fill]{fill:var(--ink)}
+.producto p{font-size:18px;color:var(--mut);max-width:40ch}
+
+/* por qué */
+.por{padding:110px 0}
+.filas{margin-top:48px;border-bottom:1px solid var(--line)}
+.fila{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center;padding:32px 0;border-top:1px solid var(--line);overflow:hidden}
+.fila::before{content:"";position:absolute;inset:0;background:var(--s);transform:translateX(-101%);transition:transform .45s var(--e)}
+.fila:hover::before{transform:none}
+.fila>*{position:relative;transition:color .3s,transform .45s var(--e)}
+.fila:hover>*{color:#F2F7F3;transform:translateX(28px)}
+.fila h3{font-size:clamp(26px,3.3vw,50px);letter-spacing:-.035em;line-height:1.02}
+.fila p{font-size:18px;line-height:1.5;color:var(--mut);max-width:42ch}
+
+/* equipo */
+.socios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.persona{border-top:1px solid var(--ink);padding-top:24px;display:flex;gap:24px;align-items:flex-start}
+.persona .cara{flex:0 0 88px;width:88px;height:88px;object-fit:cover;object-position:50% 20%;border-radius:4px;filter:grayscale(1) contrast(1.05)}
+.persona .txt{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.persona h3{font-size:28px;letter-spacing:-.025em;line-height:1.1}
+.persona .exp{color:var(--mut);font-size:15px}
+.persona .enlace{margin-top:8px;font-size:15px}
+.co{margin-top:88px}
+.sec .co h2{font-size:clamp(24px,2.6vw,36px);line-height:1.1;letter-spacing:-.025em;max-width:32ch;margin-bottom:12px}
+.co .lead{color:var(--mut);font-size:18px;margin-bottom:40px}
+.co .persona{border-top-color:var(--line);flex-direction:column;gap:8px}
+.co .persona h3{font-size:22px;letter-spacing:-.015em}
+
+/* contacto */
+.cta{background:var(--d);padding:120px 0;border-top:1px solid var(--line)}
+.cta h2{font-size:clamp(40px,7vw,104px);line-height:.96;margin-bottom:28px}
+.cta .lead{color:var(--mut);margin-bottom:40px;max-width:48ch}
+.cta .li{margin-left:24px;font-size:17px}
+.cta .small{margin-top:28px}
+
+/* notas */
+.pag{padding:72px 0 120px}
+.pag .h1{margin-bottom:20px;max-width:22ch}
+.pag>.ancho>.lead{color:var(--mut);margin-bottom:56px}
+.lista{border-top:1px solid var(--ink)}
+.item{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none}
 .item .nota span{display:block}
-@media (max-width:860px){.item{grid-template-columns:1fr}}
-.trabajos.tres-t{display:block;background:none;border:0;border-top:1px solid var(--ink)}
-.trabajos.tres-t .trabajo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:var(--s8);align-items:end;background:none;padding:var(--s7) 0;border-bottom:1px solid var(--line)}
-.trabajo .t-izq .marca{margin-bottom:var(--s5)}
-.trabajo .t-izq .gran,.trabajo .t-izq .cifra{font-size:clamp(40px,5vw,68px);margin:0}
-.trabajo .t-der{display:flex;flex-direction:column;gap:var(--s4)}
-.trabajo .t-der p{font-size:18px;max-width:46ch}
-.trabajo .t-der .enlace{margin-top:0}
-@media (max-width:860px){.trabajos.tres-t .trabajo{grid-template-columns:1fr;row-gap:var(--s4);padding:var(--s6) 0}}
+.item h3{font-size:clamp(24px,2.6vw,34px);line-height:1.1;letter-spacing:-.025em;margin-bottom:8px}
+.item p{color:var(--mut);max-width:60ch}
+.item:hover h3{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.art{max-width:720px}
+.art h1{font-weight:600;font-size:clamp(34px,5vw,64px);line-height:1;letter-spacing:-.035em;margin-bottom:28px}
+.art h2{font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:56px 0 16px}
+.art p{font-size:18px;line-height:1.6;margin-bottom:24px;max-width:66ch}
+.art .lead{font-size:20px;line-height:1.5;margin-bottom:56px;color:var(--mut)}
+.art .nota,.art .dato{font-size:14px;line-height:1.5;margin-bottom:0}
+.art .meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:28px}
+.art .cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:48px 0;border-top:1px solid var(--ink)}
+.art .cifras div{padding:20px 20px 4px 0}
+.art .cifras b{display:block;font-weight:600;font-size:clamp(36px,5vw,56px);line-height:1;letter-spacing:-.04em;margin-bottom:8px}
+.art .cifras span{font-size:14px;line-height:1.4;color:var(--mut)}
+.art .firma{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;font-size:15px}
+.art .llamada{margin-top:56px}
+.art .llamada .enlace{display:inline-block;background:var(--a);color:var(--on);font-weight:600;font-size:17px;line-height:1.3;padding:16px 24px;border:0;border-radius:4px;transition:transform .2s var(--e)}
+.art .llamada .enlace:hover{transform:translateY(-2px)}
+.art .video{margin:48px 0 0}
+.art .video video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:6px}
+.art .video figcaption{margin-top:12px}
+
+/* demo PrevenMet */
+.demo{border:1px solid var(--line);background:var(--d);border-radius:6px;padding:32px;margin:48px 0}
+.art .demo>.nota{margin-bottom:24px}
+.demo-in{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;align-items:start}
+.demo-tabs button{display:block;width:100%;text-align:left;padding:13px 0;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;font-size:16px;color:var(--mut);cursor:pointer;transition:color .24s var(--e)}
+.demo-tabs button:first-child{border-top:1px solid var(--ink)}
+.demo-tabs button:hover{color:var(--ink)}
+.demo-tabs button[aria-selected=true]{color:var(--ink);font-weight:600}
+.demo-tel{background:var(--bg);border-radius:6px;padding:24px;min-height:300px}
+.demo-top{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);padding-bottom:16px;border-bottom:1px solid var(--line)}
+.demo-top span:first-child{color:var(--ink);font-weight:600}
+.art .demo .alerta{font-size:14px;line-height:1.5;color:var(--mut);margin:16px 0 0}
+.demo-p{animation:demoin .24s var(--e)}
+@keyframes demoin{from{opacity:0;transform:translateY(8px)}}
+.art .demo .burb{background:var(--s);color:#F2F7F3;border-radius:6px;padding:24px;font-size:18px;line-height:1.5;margin:16px 0;max-width:none}
+.art .demo .evita{font-size:15px;margin:0;font-weight:600}
+
+/* legales */
+.legal h2{font-size:22px}
+.legal p{font-size:16px}
+.legal .ficha{border:1px solid var(--line);background:var(--d);border-radius:6px;padding:24px;margin:32px 0}
+.legal .ficha p{margin:0 0 16px;font-size:15px}
+.legal .ficha p:last-child{margin:0}
+
+@media (max-width:900px){
+  .ancho{padding:0 22px}
+  nav{gap:18px}
+  .hero-in,.fila,.cine-cab,.trabajo,.socios,.tres,.prods{grid-template-columns:minmax(0,1fr)}
+  .hero-in,.fila,.cine-cab{gap:20px}
+  .tres,.socios,.prods{gap:32px}
+  .trabajo{row-gap:18px;padding:32px 0}
+  .hero h1>.caja{white-space:normal}
+  .film{min-height:112vw}
+  .film .pg{top:16px;left:20px}
+  .film .de{left:20px;top:32px}
+  .film .cap{left:20px;right:20px}
+  .suelo{grid-template-columns:minmax(0,1fr)}
+  .suelo a{border-right:0;border-bottom:1px solid var(--line);margin:0;padding-right:0}
+  .suelo a:last-child{border-bottom:0}
+  .sec,.por{padding:72px 0}
+  .sec h2{margin-bottom:32px}
+  .cine{padding:64px 0}
+  .cine-cab{padding-bottom:32px}
+  .prods{margin-top:48px}
+  .son{right:10px;top:10px;font-size:14px;padding:8px 12px}
+  .fila{padding:24px 0}
+  .fila:hover>*{transform:translateX(12px)}
+  .co{margin-top:64px}
+  .cta{padding:80px 0}
+  .cta .li{display:inline-block;margin:24px 0 0}
+  .pag{padding:48px 0 88px}
+  .item{grid-template-columns:minmax(0,1fr);gap:8px}
+  .art .cifras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .demo-in{grid-template-columns:minmax(0,1fr)}
+  .demo{padding:20px}
+  .demo-tel{min-height:0}
+  .pie .dato{margin-left:0}
+}
+@media (max-width:560px){nav .boton{display:none}.lead{font-size:18px}.art .lead{font-size:18px}}
+@supports (animation-timeline:view()){
+  .marco{animation:abre linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  @keyframes abre{from{transform:scale(.82)}to{transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
-<header class="cab claro">
+<header class="cab">
   <div class="ancho cab-in">
-    <a href="index.html" aria-label="Vex&amp;Co, inicio"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3955 724" role="img" aria-label="Vex&amp;Co"><g transform="translate(-25.0,712.0) scale(1,-1)"><path fill="#111111" d="M282 0 25 700H153L355 124L558 700H685L428 0Z"></path><path fill="#111111" d="M738 0V700H1190V603H858V402H1160V307H858V97H1190V0Z"></path><path fill="#111111" d="M1672 0 1225 700H1363L1810 0ZM1227 0 1465 386 1535 294 1363 0ZM1568 317 1500 409 1670 700H1806Z"></path><path fill="#D2461F" d="M2392 0 1948 609V700H2366V598H2022L2068 629L2521 0ZM2135 -6Q2062 -6 2005.5 22.0Q1949 50 1917.0 100.5Q1885 151 1885 219Q1885 321 1950.5 377.0Q2016 433 2127 433H2159L2165 351H2140Q2077 351 2038.5 316.5Q2000 282 2000 222Q2000 182 2016.5 153.5Q2033 125 2064.0 110.0Q2095 95 2139 95Q2188 95 2227.0 115.0Q2266 135 2295.5 169.0Q2325 203 2345.0 245.5Q2365 288 2376.5 331.5Q2388 375 2391 414H2496Q2492 356 2473.5 296.5Q2455 237 2423.0 183.0Q2391 129 2347.5 86.5Q2304 44 2250.5 19.0Q2197 -6 2135 -6Z"></path><path fill="#111111" d="M2940 -12Q2835 -12 2759.0 33.5Q2683 79 2642.5 160.5Q2602 242 2602 349Q2602 457 2642.5 538.5Q2683 620 2759.0 666.0Q2835 712 2940 712Q3065 712 3144.5 650.5Q3224 589 3244 477H3112Q3099 537 3055.0 570.5Q3011 604 2939 604Q2872 604 2824.0 573.5Q2776 543 2750.0 485.5Q2724 428 2724 349Q2724 270 2750.0 213.5Q2776 157 2824.0 126.0Q2872 95 2939 95Q3011 95 3054.5 127.5Q3098 160 3112 219H3245Q3224 110 3144.5 49.0Q3065 -12 2940 -12Z"></path><path fill="#111111" d="M3631 -12Q3527 -12 3448.5 34.0Q3370 80 3326.0 161.0Q3282 242 3282 350Q3282 457 3326.0 538.5Q3370 620 3448.5 666.0Q3527 712 3631 712Q3736 712 3814.5 666.0Q3893 620 3936.5 538.5Q3980 457 3980 350Q3980 242 3936.5 161.0Q3893 80 3814.5 34.0Q3736 -12 3631 -12ZM3631 95Q3701 95 3751.5 125.5Q3802 156 3830.0 213.5Q3858 271 3858 350Q3858 429 3830.0 486.0Q3802 543 3751.5 573.5Q3701 604 3631 604Q3563 604 3512.0 573.5Q3461 543 3432.5 486.0Q3404 429 3404 350Q3404 271 3432.5 213.5Q3461 156 3512.0 125.5Q3563 95 3631 95Z"></path></g></svg></a>
+    <a href="index.html" aria-label="Vex&amp;Co, inicio"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3955 724" role="img" aria-label="Vex&amp;Co"><g transform="translate(-25.0,712.0) scale(1,-1)"><path fill="#EFF5F1" d="M282 0 25 700H153L355 124L558 700H685L428 0Z"></path><path fill="#EFF5F1" d="M738 0V700H1190V603H858V402H1160V307H858V97H1190V0Z"></path><path fill="#EFF5F1" d="M1672 0 1225 700H1363L1810 0ZM1227 0 1465 386 1535 294 1363 0ZM1568 317 1500 409 1670 700H1806Z"></path><path fill="#FF7A59" d="M2392 0 1948 609V700H2366V598H2022L2068 629L2521 0ZM2135 -6Q2062 -6 2005.5 22.0Q1949 50 1917.0 100.5Q1885 151 1885 219Q1885 321 1950.5 377.0Q2016 433 2127 433H2159L2165 351H2140Q2077 351 2038.5 316.5Q2000 282 2000 222Q2000 182 2016.5 153.5Q2033 125 2064.0 110.0Q2095 95 2139 95Q2188 95 2227.0 115.0Q2266 135 2295.5 169.0Q2325 203 2345.0 245.5Q2365 288 2376.5 331.5Q2388 375 2391 414H2496Q2492 356 2473.5 296.5Q2455 237 2423.0 183.0Q2391 129 2347.5 86.5Q2304 44 2250.5 19.0Q2197 -6 2135 -6Z"></path><path fill="#EFF5F1" d="M2940 -12Q2835 -12 2759.0 33.5Q2683 79 2642.5 160.5Q2602 242 2602 349Q2602 457 2642.5 538.5Q2683 620 2759.0 666.0Q2835 712 2940 712Q3065 712 3144.5 650.5Q3224 589 3244 477H3112Q3099 537 3055.0 570.5Q3011 604 2939 604Q2872 604 2824.0 573.5Q2776 543 2750.0 485.5Q2724 428 2724 349Q2724 270 2750.0 213.5Q2776 157 2824.0 126.0Q2872 95 2939 95Q3011 95 3054.5 127.5Q3098 160 3112 219H3245Q3224 110 3144.5 49.0Q3065 -12 2940 -12Z"></path><path fill="#EFF5F1" d="M3631 -12Q3527 -12 3448.5 34.0Q3370 80 3326.0 161.0Q3282 242 3282 350Q3282 457 3326.0 538.5Q3370 620 3448.5 666.0Q3527 712 3631 712Q3736 712 3814.5 666.0Q3893 620 3936.5 538.5Q3980 457 3980 350Q3980 242 3936.5 161.0Q3893 80 3814.5 34.0Q3736 -12 3631 -12ZM3631 95Q3701 95 3751.5 125.5Q3802 156 3830.0 213.5Q3858 271 3858 350Q3858 429 3830.0 486.0Q3802 543 3751.5 573.5Q3701 604 3631 604Q3563 604 3512.0 573.5Q3461 543 3432.5 486.0Q3404 429 3404 350Q3404 271 3432.5 213.5Q3461 156 3512.0 125.5Q3563 95 3631 95Z"></path></g></svg></a>
     <nav aria-label="Principal">
       <a class="enlace" href="notas.html"><span data-i18n="nav.notes">Notas</span></a>
-      <a class="enlace" href="index.html#contacto"><span data-i18n="nav.contact">Contacto</span></a>
       <div class="idioma" role="group" aria-label="Idioma / Language">
         <button type="button" data-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
+      <a class="boton chico" href="index.html#contacto"><span data-i18n="nav.cta">Hablemos</span></a>
     </nav>
   </div>
 </header>
@@ -378,7 +296,7 @@ nav{display:flex;align-items:center;gap:var(--s6);font-size:14px}
 
 <footer class="pie oscuro">
   <div class="ancho pie-in">
-    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3955 724" role="img" aria-label="Vex&amp;Co"><g transform="translate(-25.0,712.0) scale(1,-1)"><path fill="#FFFFFF" d="M282 0 25 700H153L355 124L558 700H685L428 0Z"></path><path fill="#FFFFFF" d="M738 0V700H1190V603H858V402H1160V307H858V97H1190V0Z"></path><path fill="#FFFFFF" d="M1672 0 1225 700H1363L1810 0ZM1227 0 1465 386 1535 294 1363 0ZM1568 317 1500 409 1670 700H1806Z"></path><path fill="#D2461F" d="M2392 0 1948 609V700H2366V598H2022L2068 629L2521 0ZM2135 -6Q2062 -6 2005.5 22.0Q1949 50 1917.0 100.5Q1885 151 1885 219Q1885 321 1950.5 377.0Q2016 433 2127 433H2159L2165 351H2140Q2077 351 2038.5 316.5Q2000 282 2000 222Q2000 182 2016.5 153.5Q2033 125 2064.0 110.0Q2095 95 2139 95Q2188 95 2227.0 115.0Q2266 135 2295.5 169.0Q2325 203 2345.0 245.5Q2365 288 2376.5 331.5Q2388 375 2391 414H2496Q2492 356 2473.5 296.5Q2455 237 2423.0 183.0Q2391 129 2347.5 86.5Q2304 44 2250.5 19.0Q2197 -6 2135 -6Z"></path><path fill="#FFFFFF" d="M2940 -12Q2835 -12 2759.0 33.5Q2683 79 2642.5 160.5Q2602 242 2602 349Q2602 457 2642.5 538.5Q2683 620 2759.0 666.0Q2835 712 2940 712Q3065 712 3144.5 650.5Q3224 589 3244 477H3112Q3099 537 3055.0 570.5Q3011 604 2939 604Q2872 604 2824.0 573.5Q2776 543 2750.0 485.5Q2724 428 2724 349Q2724 270 2750.0 213.5Q2776 157 2824.0 126.0Q2872 95 2939 95Q3011 95 3054.5 127.5Q3098 160 3112 219H3245Q3224 110 3144.5 49.0Q3065 -12 2940 -12Z"></path><path fill="#FFFFFF" d="M3631 -12Q3527 -12 3448.5 34.0Q3370 80 3326.0 161.0Q3282 242 3282 350Q3282 457 3326.0 538.5Q3370 620 3448.5 666.0Q3527 712 3631 712Q3736 712 3814.5 666.0Q3893 620 3936.5 538.5Q3980 457 3980 350Q3980 242 3936.5 161.0Q3893 80 3814.5 34.0Q3736 -12 3631 -12ZM3631 95Q3701 95 3751.5 125.5Q3802 156 3830.0 213.5Q3858 271 3858 350Q3858 429 3830.0 486.0Q3802 543 3751.5 573.5Q3701 604 3631 604Q3563 604 3512.0 573.5Q3461 543 3432.5 486.0Q3404 429 3404 350Q3404 271 3432.5 213.5Q3461 156 3512.0 125.5Q3563 95 3631 95Z"></path></g></svg>
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3955 724" role="img" aria-label="Vex&amp;Co"><g transform="translate(-25.0,712.0) scale(1,-1)"><path fill="#EFF5F1" d="M282 0 25 700H153L355 124L558 700H685L428 0Z"></path><path fill="#EFF5F1" d="M738 0V700H1190V603H858V402H1160V307H858V97H1190V0Z"></path><path fill="#EFF5F1" d="M1672 0 1225 700H1363L1810 0ZM1227 0 1465 386 1535 294 1363 0ZM1568 317 1500 409 1670 700H1806Z"></path><path fill="#FF7A59" d="M2392 0 1948 609V700H2366V598H2022L2068 629L2521 0ZM2135 -6Q2062 -6 2005.5 22.0Q1949 50 1917.0 100.5Q1885 151 1885 219Q1885 321 1950.5 377.0Q2016 433 2127 433H2159L2165 351H2140Q2077 351 2038.5 316.5Q2000 282 2000 222Q2000 182 2016.5 153.5Q2033 125 2064.0 110.0Q2095 95 2139 95Q2188 95 2227.0 115.0Q2266 135 2295.5 169.0Q2325 203 2345.0 245.5Q2365 288 2376.5 331.5Q2388 375 2391 414H2496Q2492 356 2473.5 296.5Q2455 237 2423.0 183.0Q2391 129 2347.5 86.5Q2304 44 2250.5 19.0Q2197 -6 2135 -6Z"></path><path fill="#EFF5F1" d="M2940 -12Q2835 -12 2759.0 33.5Q2683 79 2642.5 160.5Q2602 242 2602 349Q2602 457 2642.5 538.5Q2683 620 2759.0 666.0Q2835 712 2940 712Q3065 712 3144.5 650.5Q3224 589 3244 477H3112Q3099 537 3055.0 570.5Q3011 604 2939 604Q2872 604 2824.0 573.5Q2776 543 2750.0 485.5Q2724 428 2724 349Q2724 270 2750.0 213.5Q2776 157 2824.0 126.0Q2872 95 2939 95Q3011 95 3054.5 127.5Q3098 160 3112 219H3245Q3224 110 3144.5 49.0Q3065 -12 2940 -12Z"></path><path fill="#EFF5F1" d="M3631 -12Q3527 -12 3448.5 34.0Q3370 80 3326.0 161.0Q3282 242 3282 350Q3282 457 3326.0 538.5Q3370 620 3448.5 666.0Q3527 712 3631 712Q3736 712 3814.5 666.0Q3893 620 3936.5 538.5Q3980 457 3980 350Q3980 242 3936.5 161.0Q3893 80 3814.5 34.0Q3736 -12 3631 -12ZM3631 95Q3701 95 3751.5 125.5Q3802 156 3830.0 213.5Q3858 271 3858 350Q3858 429 3830.0 486.0Q3802 543 3751.5 573.5Q3701 604 3631 604Q3563 604 3512.0 573.5Q3461 543 3432.5 486.0Q3404 429 3404 350Q3404 271 3432.5 213.5Q3461 156 3512.0 125.5Q3563 95 3631 95Z"></path></g></svg>
     <p class="small" data-i18n="foot.tag">El trabajo detrás de la estrategia.</p>
     <p class="dato" data-i18n="foot.copy">© 2026 Vex&amp;Co, Madrid</p>
     <p class="legales"><a class="enlace" href="aviso-legal.html"><span data-i18n="foot.legal">Aviso legal</span></a><a class="enlace" href="privacidad.html"><span data-i18n="foot.priv">Privacidad</span></a><a class="enlace" href="https://www.linkedin.com/company/vexandco/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
@@ -386,7 +304,7 @@ nav{display:flex;align-items:center;gap:var(--s6);font-size:14px}
 </footer>
 <script>
 (function(){
-  const DICT={"es": {"nav.contact": "Contacto", "hero.ante": "Estrategia &amp; ejecución", "hero.h1a": "Hacemos crecer <span class=\"gira\">negocios.</span>", "hero.cta": "Cuéntanos el problema", "hero.c1": "Años de experiencia por socio", "hero.c2": "Países donde hemos trabajado", "hero.c3": "Años con nuestro cliente más antiguo", "s.foto": "Foto pendiente", "hero.h1b": "Los tuyos <span class=\"amp\">&amp;</span> los nuestros.", "hero.p": "Ayudamos a empresas de tecnología, seguros y asistencia a abrir mercados y construir canales de socios. Desde Madrid, con experiencia en España, Latinoamérica y África.", "hero.d1": "2 socios", "hero.d2": "Más de 50 años de oficio", "hero.d3": "Más de 30 países", "hero.d4": "Madrid", "que.ante": "Qué hacemos", "que.h2": "Crecer. Operar. Construir. <span class=\"tono\">Tres formas de trabajar contigo.</span>", "q1.h": "Crecer", "q1.l": "Vender más y en más sitios.", "q1.p": "Entrar en un país. Montar un canal de socios. Poner orden entre marketing y ventas. Dirigir tu equipo comercial mientras lo necesites.", "q2.h": "Operar", "q2.l": "Que la empresa aguante el crecimiento.", "q2.p": "Rediseñar la atención al cliente. Formar al equipo que cuida las cuentas. Planificar la cadena de suministro. Elegir e implantar el sistema adecuado.", "q3.h": "Construir", "q3.l": "Lo que todavía no existe.", "q3.p": "Un producto digital, un servicio nuevo para tus clientes, una línea de negocio. Lo diseñamos, lo probamos y lo ponemos en marcha contigo.", "como.ante": "Cómo empezamos", "como.h2": "Tres puertas de entrada. <span class=\"tono\">Elige la que encaje con tu momento.</span>", "c1.h": "Un sprint", "c1.p": "Un problema, alcance cerrado y precio fijo. Sales con algo funcionando, no con un informe.", "c2.h": "Dirección por horas", "c2.p": "Uno de nosotros al frente de un área, sin sumar un directivo a tiempo completo.", "c3.h": "Un proyecto compartido", "c3.p": "Cuando la oportunidad es grande, la construimos contigo. Con algunos clientes compartimos también el riesgo.", "prod.ante": "Lo que construimos por nuestra cuenta", "prod.h2": "Cuando nadie lo resuelve bien, <span class=\"tono\">hacemos el producto.</span>", "p1.p": "Avisa al asegurado antes de la tormenta. Menos siniestros para la aseguradora, menos disgustos para el cliente.", "p2.p": "Acompaña a una familia con los trámites cuando alguien fallece.", "prod.sello": "Un producto de Vex&amp;Co", "prod.cierre": "Construimos lo que recomendamos. Tener productos propios nos obliga a lo mismo que a ti: encontrar cliente, cuidar la caja, llegar a tiempo.", "eq.ante": "Quiénes somos", "eq.h2": "Dos socios. <span class=\"tono\">Responden por cada proyecto, de principio a fin.</span>", "s.rol": "Socio", "s1.exp": "Ventas, canales y mercados nuevos", "s1.p": "Más de 25 años entre SAP, Oracle y empresas propias en cinco países.", "s2.exp": "Seguros, asistencia y operaciones de servicio", "s2.p": "Más de 25 años en puestos directivos en seguros y asistencia. Llevó una operación de 19 a más de 30 países en África y abrió otra desde cero en Malta. Ha trabajado en MAPFRE, AXA y Solera.", "co.h2": "El «&amp; Co» va en serio. <span class=\"tono\">Los especialistas que se suman cuando el proyecto los pide.</span>", "co.p": "No salen de una base de datos: llevamos años trabajando con ellos.", "a1.exp": "Comercio electrónico y software a medida", "a1.p": "Cofundador de QUBIK Digital. Construyendo QUBIK desde 2009.", "a2.exp": "Cadena de suministro, transporte e implantaciones", "a2.p": "Treinta años entre Oracle y NTT DATA.", "a3.exp": "Estrategia digital, marca, producto y datos", "a3.p": "Más de veinte años de proyectos digitales en más de quince países.", "tr.ante": "Algunos trabajos", "tr.h2": "Hecho, no prometido.", "t1.h": "Teamcore", "t1.g": "De la adopción al valor.", "t1.p": "Un equipo de Customer Success que habla del negocio del cliente, no de la herramienta. Programa regional para Latinoamérica, dirigido desde Madrid.", "t2.h": "QUBIK Digital", "t2.cifra": "9 años", "t2.p": "Somos su CRO fraccional desde 2017: toda la dirección comercial, sin un directivo en nómina. Cinco mercados entre España y Latinoamérica.", "t3.h": "Consultora de software, de Latinoamérica a España", "t3.g": "13 reuniones, sin abrir oficina.", "t3.p": "95 empresas objetivo y 13 reuniones con socios e integradores en tres meses. La empresa salió con el mapa del mercado, conversaciones abiertas con quien decide y un canal por el que vender.", "tr.leer": "Leer la nota", "cta.ante": "Hablemos", "cta.h2": "Cuéntanos el problema.", "cta.p": "En la primera conversación te decimos si es para nosotros. En una semana, cómo lo resolveríamos y con quién.", "cta.c0": "Primera conversación", "cta.c0b": "Si es para nosotros", "cta.c1": "Una semana", "cta.c1b": "Cómo y con quién", "cta.pie": "Si no somos los indicados, te lo decimos ese mismo día.", "foot.tag": "El trabajo detrás de la estrategia.", "fr.m": "Madrid", "foot.fotos": "Fotografía: Freepik", "foot.legal": "Aviso legal", "foot.priv": "Privacidad", "foot.copy": "© 2026 Vex&amp;Co, Madrid", "nav.notes": "Notas", "n.ante": "Notas", "n.h1": "Lo que aprendemos trabajando. <span class=\"tono\">Escrito corto.</span>", "n.lead": "Sin teoría: casos, números y decisiones de proyectos reales.", "n.area.crecer": "Crecer", "n.area.operar": "Operar", "n.area.construir": "Construir", "n.fecha": "Diciembre 2026", "n.min3": "Lectura de 3 minutos", "n.share": "Compartir en LinkedIn ↗", "n.cta": "Cuéntanos el problema", "d.ante": "Pruébalo: elige quién recibe el aviso", "d.video": "PrevenMet en dos minutos", "d.ej": "Ejemplo", "d.alerta": "Aviso oficial, se envía con la marca del cliente", "n.volver": "Todas las notas", "home.n.ante": "Notas", "home.n.h2": "Lo que aprendemos trabajando. <span class=\"tono\">Escrito corto.</span>", "home.n.mas": "Todas las notas", "d0.q": "Aseguradoras", "d0.m": "Aviso naranja por viento mañana de 14 a 20 h en tu zona. Recoge el toldo y guarda lo que tengas en la terraza. Si pasa algo, abre el parte desde aquí.", "d0.e": "Evita: el siniestro, y la llamada después", "d1.q": "Compañías de asistencia", "d1.m": "Mañana, viento fuerte en Valencia y Castellón. Se esperan más avisos de hogar entre las 14 y las 22 h. Refuerza la red de reparadores en estas zonas.", "d1.e": "Evita: el pico sin gente para atenderlo", "d2.q": "Constructoras", "d2.m": "Rachas de 90 km/h mañana desde las 14 h en la obra de Paterna. Baja la grúa y asegura los andamios antes de las 13 h. Queda registrado para la prórroga.", "d2.e": "Evita: el accidente y la penalización por retraso", "d3.q": "Cooperativas agrarias", "d3.m": "Granizo probable mañana por la tarde en tus parcelas de Requena. Despliega las mallas y adelanta la recogida si puedes.", "d3.e": "Evita: la cosecha perdida", "d4.q": "Flotas y logística", "d4.m": "Granizo mañana entre las 16 y las 19 h en la ruta Zaragoza–Lleida. Resguarda los vehículos o cambia la hora de salida.", "d4.e": "Evita: vehículos parados y entregas tarde", "d5.q": "Administradores de fincas", "d5.m": "Lluvia intensa esta noche en tu edificio. Revisa los sumideros y cierra el garaje antes de las 21 h.", "d5.e": "Evita: el garaje inundado", "n0.h": "13 reuniones en España, sin abrir oficina", "n0.res": "Lo que necesita una empresa para entrar en un mercado nuevo, y cómo lo consigue en una primera etapa.", "n0.firma": "Vex&amp;Co, entrada a un mercado", "n0.c0": "Meses de programa", "n0.c1": "Empresas objetivo", "n0.c2": "Personas contactadas", "n0.c3": "Reuniones", "n0.b0": "Una empresa que entra en un país nuevo quiere tres cosas, y rápido: saber si hay mercado para lo suyo, sentarse con quien decide y no cargar con una estructura antes de vender.", "n0.b1": "Eso buscaba una consultora de software latinoamericana al llegar a España. En la primera etapa tuvo las tres.", "n0.b2": "Un mapa del mercado", "n0.b3": "95 empresas objetivo: socios e integradores que ya venden a su cliente ideal. Con nombre, con contacto y por orden de prioridad.", "n0.b4": "Conversaciones con quien decide", "n0.b5": "354 personas contactadas, cada una con un motivo para escribirle. 13 reuniones sobre la mesa.", "n0.b6": "Presencia sin estructura", "n0.b7": "Un equipo sobre el terreno desde el primer día, con el nombre y el mensaje de la empresa. Sin oficina, sin contrataciones, sin esperar.", "n0.b8": "Al cerrar la etapa, la empresa sabía a quién llamar, con qué propuesta y por qué canal. Eso es entrar en un mercado.", "n1.h": "De la adopción al valor", "n1.res": "Cómo un equipo de Customer Success pasa de acompañar el uso a defender la renovación.", "n1.firma": "Vex&amp;Co, con Teamcore", "n1.b0": "Teamcore vende software a grandes marcas de consumo masivo en Latinoamérica. Su equipo de Customer Success conoce el producto a fondo. El paso siguiente era otro: que cada conversación con el cliente hablara de su negocio, no de la herramienta.", "n1.b1": "Lo que se juega", "n1.b2": "En software, el contrato se gana una vez y se renueva cada año. La renovación y la ampliación de la cuenta se deciden mucho antes de la fecha: cuando el cliente puede decir, con sus números, qué le aporta lo que compró. Ese es el trabajo de Customer Success.", "n1.b3": "Qué hicimos", "n1.b4": "Un programa a medida, dirigido desde Madrid para un equipo repartido por la región: un lenguaje común para hablar de valor, herramientas para preparar cada cuenta y práctica sobre situaciones reales del propio equipo.", "n1.b5": "Qué se llevó la dirección", "n1.b6": "Un equipo que habla de valor con el cliente. Y, además, una radiografía de cómo trabaja hoy, hecha con sus propios datos, con una lista corta de decisiones para los treinta días siguientes.", "n1.b7": "Formar al equipo y, a la vez, darle a la dirección con qué decidir. Así trabajamos las operaciones.", "n2.h": "Avisar antes de la tormenta", "n2.res": "PrevenMet convierte la previsión del tiempo en un mensaje a la persona que puede evitar el daño.", "n2.firma": "Vex&amp;Co, PrevenMet", "n2.b0": "Toda tormenta avisa antes de llegar. El parte lo ve todo el mundo; casi nadie recibe a tiempo un mensaje que le diga qué hacer con lo suyo. PrevenMet hace eso: cruza el aviso oficial con lo que hay que proteger, decide a quién avisar y cuándo, y lo envía por WhatsApp con la marca de quien da el servicio.", "n2.b1": "Un aviso, muchos negocios", "n2.b2": "Nació para aseguradoras: menos siniestros y un cliente que nota que su seguro le cuida. Y sirve a cualquiera que tenga algo a la intemperie: una compañía de asistencia que refuerza su red antes del pico, una constructora que baja la grúa a tiempo, una cooperativa que salva la cosecha, una flota que cambia la ruta.", "n2.b3": "Medido, no supuesto", "n2.b4": "PrevenMet compara a quienes reciben el aviso con quienes no. El resultado es una cifra de daño evitado, no una impresión.", "n2.b5": "Hecho en casa", "n2.b6": "La idea, el diseño, los datos y el producto son de Vex&amp;Co. Es la misma forma de trabajar que ponemos en los proyectos de nuestros clientes: del problema al producto funcionando.", "la.0": "Quién está detrás de este sitio", "la.f0l": "Titular", "la.f0v": "Hcuadrado SL (nombre comercial: Vex&amp;Co)", "la.f1l": "Domicilio", "la.f1v": "Calle Velayos 16, 28035 Madrid, España", "la.f2l": "Contacto", "la.f2v": "hello@vexandco.com", "la.2": "Para qué sirve este sitio", "la.3": "Este sitio presenta los servicios, los productos y las notas de Vex&amp;Co. Su contenido es informativo: no constituye una oferta vinculante ni un asesoramiento a medida. Cualquier encargo se regula por la propuesta o el contrato que firmemos contigo.", "la.4": "Uso del sitio", "la.5": "Puedes navegar, leer y compartir el contenido libremente. Te pedimos que no lo uses de forma que dañe el sitio, a Vex&amp;Co o a terceros, ni para fines contrarios a la ley.", "la.6": "Propiedad intelectual", "la.7": "Los textos, el diseño, el código y las marcas Vex&amp;Co, PrevenMet y Olweis pertenecen a su titular. Puedes citar las notas indicando la fuente y enlazando a la página original. Para cualquier otro uso, escríbenos.", "la.8": "Las marcas y logotipos de clientes y de otras empresas que aparecen en el sitio pertenecen a sus respectivos titulares. Las fotografías de ambiente proceden de Freepik y se usan bajo su licencia.", "la.9": "Responsabilidad", "la.10": "Cuidamos que la información sea correcta y esté al día, pero puede contener errores u omisiones. Los enlaces a sitios de terceros se ofrecen como referencia; no respondemos de su contenido ni de sus políticas.", "la.11": "Ley aplicable", "la.12": "Este aviso se rige por la ley española. Para cualquier controversia serán competentes los juzgados y tribunales de Madrid, salvo que la normativa de consumo establezca otro fuero.", "la.ante": "Aviso legal", "la.h1": "Aviso legal", "la.lead": "Quién publica este sitio y en qué condiciones puedes usarlo.", "la.fecha": "Última actualización: diciembre de 2026", "lp.0": "Quién es responsable de tus datos", "lp.f0l": "Titular", "lp.f0v": "Hcuadrado SL (nombre comercial: Vex&amp;Co)", "lp.f1l": "Domicilio", "lp.f1v": "Calle Velayos 16, 28035 Madrid, España", "lp.f2l": "Contacto", "lp.f2v": "hello@vexandco.com", "lp.2": "Qué datos tratamos", "lp.3": "Este sitio no tiene formularios, registro ni cuentas de usuario. Solo tratamos los datos que tú nos envías cuando nos escribes: tu nombre, tu correo, tu empresa y lo que nos cuentes en el mensaje.", "lp.4": "Para qué los usamos", "lp.5": "Para responderte y, si lo pides, preparar una propuesta. La base legal es tu propia solicitud y nuestro interés legítimo en atender consultas profesionales. No enviamos comunicaciones comerciales que no hayas pedido y no tomamos decisiones automatizadas sobre ti.", "lp.6": "Cuánto tiempo los guardamos", "lp.7": "Mientras dure la conversación o la relación profesional y, después, el tiempo que la ley exija para atender posibles responsabilidades. Si nos pides que los borremos antes, lo hacemos salvo que una obligación legal lo impida.", "lp.8": "Con quién los compartimos", "lp.9": "No vendemos ni cedemos tus datos. Solo acceden a ellos los proveedores que nos prestan servicio, como el correo electrónico o el alojamiento del sitio, que actúan por encargo nuestro. Si alguno está fuera del Espacio Económico Europeo, la transferencia se hace con las garantías que exige la normativa.", "lp.10": "Tus derechos", "lp.11": "Puedes pedirnos acceso a tus datos, que los corrijamos o los borremos, que limitemos su uso, oponerte a él o llevártelos a otro proveedor. Escribe a hello@vexandco.com y te respondemos en el plazo legal. Si crees que no lo hemos resuelto bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).", "lp.12": "Cookies y datos técnicos", "lp.13": "Este sitio no usa cookies de seguimiento, publicidad ni analítica. Solo guarda en tu propio navegador el idioma que eliges, y ese dato no nos llega. Como cualquier sitio, el proveedor de alojamiento registra datos técnicos de acceso, como la dirección IP, por motivos de seguridad.", "lp.14": "Cambios", "lp.15": "Si cambiamos esta política, publicaremos aquí la versión nueva con su fecha.", "lp.ante": "Privacidad", "lp.h1": "Política de privacidad", "lp.lead": "Qué datos tuyos tratamos, para qué y cómo ejercer tus derechos. Corto, porque tratamos muy pocos.", "lp.fecha": "Última actualización: diciembre de 2026", "hero.p2": "Hemos hecho lo que ofrecemos: dirigir equipos comerciales, abrir mercados, operar centros de servicio, gestionar cadenas de suministro y desarrollar software. Y lo seguimos haciendo con nuestros propios productos."}, "en": {"nav.contact": "Contact", "hero.ante": "Strategy &amp; execution", "hero.h1a": "We grow <span class=\"gira\">businesses.</span>", "hero.cta": "Tell us the problem", "hero.c1": "Years of experience per partner", "hero.c2": "Countries we have worked in", "hero.c3": "Years with our longest-standing client", "s.foto": "Photo to come", "hero.h1b": "Yours <span class=\"amp\">&amp;</span> ours.", "hero.p": "We help technology, insurance and assistance companies open markets and build partner channels. From Madrid, with experience across Spain, Latin America and Africa.", "hero.d1": "2 partners", "hero.d2": "50+ years in the field", "hero.d3": "30+ countries", "hero.d4": "Madrid", "que.ante": "What we do", "que.h2": "Grow. Run. Build. <span class=\"tono\">Three ways to work with you.</span>", "q1.h": "Grow", "q1.l": "Sell more, in more places.", "q1.p": "Enter a country. Build a partner channel. Align marketing and sales. Lead your commercial team for as long as you need.", "q2.h": "Run", "q2.l": "Make the company hold its own growth.", "q2.p": "Redesign customer operations. Train the team that looks after accounts. Plan the supply chain. Choose and deploy the right system.", "q3.h": "Build", "q3.l": "What does not exist yet.", "q3.p": "A digital product, a new service for your customers, a business line. We design it, test it and launch it with you.", "como.ante": "How we start", "como.h2": "Three ways in. <span class=\"tono\">Pick the one that fits where you are.</span>", "c1.h": "A sprint", "c1.p": "One problem, fixed scope, fixed price. You leave with something working, not a report.", "c2.h": "Fractional leadership", "c2.p": "One of us leading an area, without adding a full-time executive.", "c3.h": "A shared venture", "c3.p": "When the opportunity is large, we build it with you. With some clients we share the risk too.", "prod.ante": "What we build on our own", "prod.h2": "When nobody solves it well, <span class=\"tono\">we build the product.</span>", "p1.p": "Warns policyholders before the storm. Fewer claims for the insurer, less trouble for the customer.", "p2.p": "Guides a family through the paperwork when someone dies.", "prod.sello": "A Vex&amp;Co product", "prod.cierre": "We build what we recommend. Having our own products holds us to what you face: find customers, protect cash, ship on time.", "eq.ante": "Who we are", "eq.h2": "Two partners. <span class=\"tono\">They answer for every project, start to finish.</span>", "s.rol": "Partner", "s1.exp": "Sales, channels and new markets", "s1.p": "More than 25 years across SAP, Oracle and his own companies in five countries.", "s2.exp": "Insurance, assistance and service operations", "s2.p": "More than 25 years in senior roles in insurance and assistance. Took an operation from 19 to 30+ countries in Africa and opened another from scratch in Malta. Has worked at MAPFRE, AXA and Solera.", "co.h2": "The “&amp; Co” is meant literally. <span class=\"tono\">The specialists who join when the project calls for them.</span>", "co.p": "Not from a database: we have worked with them for years.", "a1.exp": "eCommerce and custom software", "a1.p": "Co-founder of QUBIK Digital. Building QUBIK since 2009.", "a2.exp": "Supply chain, transportation and deployments", "a2.p": "Thirty years across Oracle and NTT DATA.", "a3.exp": "Digital strategy, brand, product and data", "a3.p": "Twenty-plus years of digital projects in more than fifteen countries.", "tr.ante": "Selected work", "tr.h2": "Done, not promised.", "t1.h": "Teamcore", "t1.g": "From adoption to value.", "t1.p": "A Customer Success team that talks about the client’s business, not the tool. A regional programme for Latin America, run from Madrid.", "t2.h": "QUBIK Digital", "t2.cifra": "9 years", "t2.p": "Their fractional CRO since 2017: full commercial leadership without an executive on payroll. Five markets across Spain and Latin America.", "t3.h": "Software consultancy, Latin America to Spain", "t3.g": "13 meetings, no office opened.", "t3.p": "95 target companies and 13 meetings with partners and integrators in three months. The company left with a map of the market, open conversations with decision-makers and a channel to sell through.", "tr.leer": "Read the note", "cta.ante": "Let’s talk", "cta.h2": "Tell us the problem.", "cta.p": "In the first conversation we tell you whether it is for us. Within a week, how we would solve it and with whom.", "cta.c0": "First conversation", "cta.c0b": "Whether it is for us", "cta.c1": "One week", "cta.c1b": "How and with whom", "cta.pie": "If we are not the right fit, we tell you that same day.", "foot.tag": "The work behind the strategy.", "fr.m": "Madrid", "foot.fotos": "Photography: Freepik", "foot.legal": "Legal notice", "foot.priv": "Privacy", "foot.copy": "© 2026 Vex&amp;Co, Madrid", "nav.notes": "Notes", "n.ante": "Notes", "n.h1": "What we learn on the job. <span class=\"tono\">Written short.</span>", "n.lead": "No theory: cases, numbers and decisions from real projects.", "n.area.crecer": "Grow", "n.area.operar": "Run", "n.area.construir": "Build", "n.fecha": "December 2026", "n.min3": "3-minute read", "n.share": "Share on LinkedIn ↗", "n.cta": "Tell us the problem", "d.ante": "Try it: choose who gets the warning", "d.video": "PrevenMet in two minutes, in Spanish", "d.ej": "Example", "d.alerta": "Official warning, sent under the client’s brand", "n.volver": "All notes", "home.n.ante": "Notes", "home.n.h2": "What we learn on the job. <span class=\"tono\">Written short.</span>", "home.n.mas": "All notes", "d0.q": "Insurers", "d0.m": "Amber wind warning tomorrow from 2 to 8 pm in your area. Roll up the awning and bring in anything on the terrace. If something happens, open your claim from here.", "d0.e": "Prevents: the claim, and the call after it", "d1.q": "Assistance companies", "d1.m": "Strong wind tomorrow in Valencia and Castellón. Expect more home call-outs between 2 and 10 pm. Reinforce the repair network in these areas.", "d1.e": "Prevents: a peak with nobody to handle it", "d2.q": "Construction", "d2.m": "Gusts of 90 km/h tomorrow from 2 pm at the Paterna site. Lower the crane and secure the scaffolding before 1 pm. Logged for the deadline extension.", "d2.e": "Prevents: the accident and the late penalty", "d3.q": "Farm cooperatives", "d3.m": "Hail likely tomorrow afternoon on your plots in Requena. Deploy the nets and bring the harvest forward if you can.", "d3.e": "Prevents: a lost harvest", "d4.q": "Fleets and logistics", "d4.m": "Hail tomorrow between 4 and 7 pm on the Zaragoza–Lleida route. Shelter the vehicles or change the departure time.", "d4.e": "Prevents: vehicles off the road and late deliveries", "d5.q": "Property managers", "d5.m": "Heavy rain tonight at your building. Check the drains and close the garage before 9 pm.", "d5.e": "Prevents: a flooded garage", "n0.h": "13 meetings in Spain, without opening an office", "n0.res": "What a company needs to enter a new market, and how it gets it in a first stage.", "n0.firma": "Vex&amp;Co, market entry", "n0.c0": "Months of programme", "n0.c1": "Target companies", "n0.c2": "People contacted", "n0.c3": "Meetings", "n0.b0": "A company entering a new country wants three things, fast: to know whether there is a market for what it sells, to sit down with whoever decides, and not to carry a structure before it sells.", "n0.b1": "That is what a Latin American software consultancy was after when it came to Spain. In the first stage it got all three.", "n0.b2": "A map of the market", "n0.b3": "95 target companies: partners and integrators already selling to its ideal customer. Named, with contacts, in order of priority.", "n0.b4": "Conversations with whoever decides", "n0.b5": "354 people contacted, each with a reason to write. 13 meetings on the table.", "n0.b6": "Presence without structure", "n0.b7": "A team on the ground from day one, under the company’s name and message. No office, no hires, no waiting.", "n0.b8": "By the end of the stage, the company knew whom to call, with what offer and through which channel. That is entering a market.", "n1.h": "From adoption to value", "n1.res": "How a Customer Success team moves from supporting usage to defending the renewal.", "n1.firma": "Vex&amp;Co, with Teamcore", "n1.b0": "Teamcore sells software to major consumer-goods brands across Latin America. Its Customer Success team knows the product inside out. The next step was a different one: for every client conversation to be about the client’s business, not the tool.", "n1.b1": "What is at stake", "n1.b2": "In software, the contract is won once and renewed every year. Renewal and account expansion are decided long before the date: when the client can say, with their own numbers, what they get from what they bought. That is the job of Customer Success.", "n1.b3": "What we did", "n1.b4": "A tailored programme, run from Madrid for a team spread across the region: a shared language for talking about value, tools to prepare each account, and practice on the team’s own real situations.", "n1.b5": "What leadership took away", "n1.b6": "A team that talks value with the client. And, on top of that, a clear picture of how it works today, built on its own data, with a short list of decisions for the next thirty days.", "n1.b7": "Train the team and, at the same time, give leadership what it needs to decide. That is how we work on operations.", "n2.h": "A warning before the storm", "n2.res": "PrevenMet turns the weather forecast into a message to the person who can prevent the damage.", "n2.firma": "Vex&amp;Co, PrevenMet", "n2.b0": "Every storm gives notice before it arrives. Everyone sees the forecast; almost nobody gets, in time, a message telling them what to do about what is theirs. PrevenMet does that: it matches the official warning with what needs protecting, decides whom to warn and when, and sends it over WhatsApp under the brand of whoever provides the service.", "n2.b1": "One warning, many businesses", "n2.b2": "It was born for insurers: fewer claims and a customer who feels looked after. And it serves anyone with something out in the open: an assistance company reinforcing its network before the peak, a builder lowering the crane in time, a cooperative saving the harvest, a fleet changing its route.", "n2.b3": "Measured, not assumed", "n2.b4": "PrevenMet compares those who get the warning with those who do not. The result is a figure for damage avoided, not an impression.", "n2.b5": "Built in-house", "n2.b6": "The idea, the design, the data and the product are Vex&amp;Co’s. It is the same way of working we bring to our clients’ projects: from the problem to a working product.", "la.0": "Who is behind this site", "la.f0l": "Owner", "la.f0v": "Hcuadrado SL (trading as Vex&amp;Co)", "la.f1l": "Registered address", "la.f1v": "Calle Velayos 16, 28035 Madrid, Spain", "la.f2l": "Contact", "la.f2v": "hello@vexandco.com", "la.2": "What this site is for", "la.3": "This site presents the services, products and notes of Vex&amp;Co. Its content is for information only: it is not a binding offer or tailored advice. Any engagement is governed by the proposal or contract we sign with you.", "la.4": "Use of the site", "la.5": "You may browse, read and share the content freely. Please do not use it in ways that harm the site, Vex&amp;Co or third parties, or for unlawful purposes.", "la.6": "Intellectual property", "la.7": "The texts, design, code and the Vex&amp;Co, PrevenMet and Olweis brands belong to their owner. You may quote the notes if you credit the source and link to the original page. For any other use, write to us.", "la.8": "Client and third-party brands and logos shown on the site belong to their respective owners. Ambient photographs come from Freepik and are used under its licence.", "la.9": "Liability", "la.10": "We take care to keep the information accurate and current, but it may contain errors or omissions. Links to third-party sites are provided for reference; we are not responsible for their content or policies.", "la.11": "Governing law", "la.12": "This notice is governed by Spanish law. Any dispute will be heard by the courts of Madrid, unless consumer law provides otherwise.", "la.ante": "Legal notice", "la.h1": "Legal notice", "la.lead": "Who publishes this site and on what terms you may use it.", "la.fecha": "Last updated: December 2026", "lp.0": "Who is responsible for your data", "lp.f0l": "Owner", "lp.f0v": "Hcuadrado SL (trading as Vex&amp;Co)", "lp.f1l": "Registered address", "lp.f1v": "Calle Velayos 16, 28035 Madrid, Spain", "lp.f2l": "Contact", "lp.f2v": "hello@vexandco.com", "lp.2": "What data we process", "lp.3": "This site has no forms, sign-up or user accounts. We only process the data you send us when you write to us: your name, your email, your company and whatever you tell us in the message.", "lp.4": "What we use it for", "lp.5": "To reply to you and, if you ask, prepare a proposal. The legal basis is your own request and our legitimate interest in handling professional enquiries. We do not send marketing you have not asked for and we make no automated decisions about you.", "lp.6": "How long we keep it", "lp.7": "For as long as the conversation or professional relationship lasts and, afterwards, for the time the law requires to address possible liabilities. If you ask us to delete it sooner, we will unless a legal obligation prevents it.", "lp.8": "Who we share it with", "lp.9": "We do not sell or hand over your data. It is only accessed by the providers that serve us, such as email or site hosting, acting on our behalf. If any of them is outside the European Economic Area, the transfer is made with the safeguards the law requires.", "lp.10": "Your rights", "lp.11": "You can ask us for access to your data, to correct or delete it, to restrict its use, to object to it or to take it to another provider. Write to hello@vexandco.com and we will reply within the legal deadline. If you think we have not handled it properly, you can complain to the Spanish Data Protection Agency (aepd.es).", "lp.12": "Cookies and technical data", "lp.13": "This site uses no tracking, advertising or analytics cookies. It only stores the language you choose in your own browser, and that never reaches us. As with any site, the hosting provider logs technical access data, such as IP address, for security reasons.", "lp.14": "Changes", "lp.15": "If we change this policy, we will publish the new version here with its date.", "lp.ante": "Privacy", "lp.h1": "Privacy policy", "lp.lead": "What data of yours we process, what for and how to exercise your rights. Short, because we process very little.", "lp.fecha": "Last updated: December 2026", "hero.p2": "We have done what we offer: led sales teams, opened markets, run service operations, managed supply chains and built software. And we still do, with products of our own."}};
+  const DICT={"es": {"hero.h1a": "Menos informes.", "hero.cta": "Cuéntanos el problema", "hero.h1b": "Más", "hero.p": "<b>Hacemos crecer negocios.</b> Abrimos mercados y construimos canales de socios para empresas de tecnología, seguros y asistencia. Lo hacen los socios, dentro de tu empresa.", "que.h2": "Tres formas de trabajar contigo.", "q1.h": "Crecer", "q1.l": "Vender más y en más sitios.", "q1.p": "Entrar en un país. Montar un canal de socios. Poner orden entre marketing y ventas. Dirigir tu equipo comercial mientras lo necesites.", "q2.h": "Operar", "q2.l": "Que la empresa aguante el crecimiento.", "q2.p": "Rediseñar la atención al cliente. Formar al equipo que cuida las cuentas. Planificar la cadena de suministro. Elegir e implantar el sistema adecuado.", "q3.h": "Construir", "q3.l": "Lo que todavía no existe.", "q3.p": "Un producto digital, un servicio nuevo para tus clientes, una línea de negocio. Lo diseñamos, lo probamos y lo ponemos en marcha contigo.", "p1.p": "Avisa al asegurado antes de la tormenta. Menos siniestros para la aseguradora, menos disgustos para el cliente.", "p2.p": "Acompaña a una familia con los trámites cuando alguien fallece.", "eq.h2": "Dos socios. <span class=\"tono\">Responden por cada proyecto, de principio a fin.</span>", "s1.exp": "Ventas, canales y mercados nuevos", "s1.p": "Más de 25 años entre SAP, Oracle y empresas propias en cinco países.", "s2.exp": "Seguros, asistencia y operaciones de servicio", "s2.p": "Más de 25 años en puestos directivos en seguros y asistencia. Llevó una operación de 19 a más de 30 países en África y abrió otra desde cero en Malta. Ha trabajado en MAPFRE, AXA y Solera.", "co.h2": "El «&amp; Co» va en serio. <span class=\"tono\">Los especialistas que se suman cuando el proyecto los pide.</span>", "co.p": "No salen de una base de datos: llevamos años trabajando con ellos.", "a1.exp": "Comercio electrónico y software a medida", "a1.p": "Cofundador de QUBIK Digital. Construyendo QUBIK desde 2009.", "a2.exp": "Cadena de suministro, transporte e implantaciones", "a2.p": "Treinta años entre Oracle y NTT DATA.", "a3.exp": "Estrategia digital, marca, producto y datos", "a3.p": "Más de veinte años de proyectos digitales en más de quince países.", "tr.h2": "Hecho, no prometido.", "t1.g": "De la adopción al valor.", "t1.p": "Un equipo de Customer Success que habla del negocio del cliente, no de la herramienta. Programa regional para Latinoamérica, dirigido desde Madrid.", "t2.cifra": "9 años", "t2.p": "Somos su CRO fraccional desde 2017: toda la dirección comercial, sin un directivo en nómina. Cinco mercados entre España y Latinoamérica.", "t3.h": "Consultora de software, de Latinoamérica a España", "t3.g": "13 reuniones, sin abrir oficina.", "t3.p": "95 empresas objetivo y 13 reuniones con socios e integradores en tres meses. La empresa salió con el mapa del mercado, conversaciones abiertas con quien decide y un canal por el que vender.", "tr.leer": "Leer la nota", "cta.h2": "Cuéntanos el problema.", "cta.p": "En la primera conversación te decimos si es para nosotros. En una semana, cómo lo resolveríamos y con quién.", "cta.pie": "Si no somos los indicados, te lo decimos ese mismo día.", "foot.tag": "El trabajo detrás de la estrategia.", "foot.legal": "Aviso legal", "foot.priv": "Privacidad", "foot.copy": "© 2026 Vex&amp;Co, Madrid", "nav.notes": "Notas", "n.h1": "Lo que aprendemos trabajando. <span class=\"tono\">Escrito corto.</span>", "n.lead": "Sin teoría: casos, números y decisiones de proyectos reales.", "n.area.crecer": "Crecer", "n.area.operar": "Operar", "n.area.construir": "Construir", "n.fecha": "Diciembre 2026", "n.share": "Compartir en LinkedIn ↗", "n.cta": "Cuéntanos el problema", "d.ante": "Pruébalo: elige quién recibe el aviso", "d.video": "PrevenMet en dos minutos", "d.ej": "Ejemplo", "d.alerta": "Aviso oficial, se envía con la marca del cliente", "n.volver": "Todas las notas", "d0.q": "Aseguradoras", "d0.m": "Aviso naranja por viento mañana de 14 a 20 h en tu zona. Recoge el toldo y guarda lo que tengas en la terraza. Si pasa algo, abre el parte desde aquí.", "d0.e": "Evita: el siniestro, y la llamada después", "d1.q": "Compañías de asistencia", "d1.m": "Mañana, viento fuerte en Valencia y Castellón. Se esperan más avisos de hogar entre las 14 y las 22 h. Refuerza la red de reparadores en estas zonas.", "d1.e": "Evita: el pico sin gente para atenderlo", "d2.q": "Constructoras", "d2.m": "Rachas de 90 km/h mañana desde las 14 h en la obra de Paterna. Baja la grúa y asegura los andamios antes de las 13 h. Queda registrado para la prórroga.", "d2.e": "Evita: el accidente y la penalización por retraso", "d3.q": "Cooperativas agrarias", "d3.m": "Granizo probable mañana por la tarde en tus parcelas de Requena. Despliega las mallas y adelanta la recogida si puedes.", "d3.e": "Evita: la cosecha perdida", "d4.q": "Flotas y logística", "d4.m": "Granizo mañana entre las 16 y las 19 h en la ruta Zaragoza–Lleida. Resguarda los vehículos o cambia la hora de salida.", "d4.e": "Evita: vehículos parados y entregas tarde", "d5.q": "Administradores de fincas", "d5.m": "Lluvia intensa esta noche en tu edificio. Revisa los sumideros y cierra el garaje antes de las 21 h.", "d5.e": "Evita: el garaje inundado", "n0.h": "13 reuniones en España, sin abrir oficina", "n0.res": "Lo que necesita una empresa para entrar en un mercado nuevo, y cómo lo consigue en una primera etapa.", "n0.firma": "Vex&amp;Co, entrada a un mercado", "n0.c0": "Meses de programa", "n0.c1": "Empresas objetivo", "n0.c2": "Personas contactadas", "n0.c3": "Reuniones", "n0.b0": "Una empresa que entra en un país nuevo quiere tres cosas, y rápido: saber si hay mercado para lo suyo, sentarse con quien decide y no cargar con una estructura antes de vender.", "n0.b1": "Eso buscaba una consultora de software latinoamericana al llegar a España. En la primera etapa tuvo las tres.", "n0.b2": "Un mapa del mercado", "n0.b3": "95 empresas objetivo: socios e integradores que ya venden a su cliente ideal. Con nombre, con contacto y por orden de prioridad.", "n0.b4": "Conversaciones con quien decide", "n0.b5": "354 personas contactadas, cada una con un motivo para escribirle. 13 reuniones sobre la mesa.", "n0.b6": "Presencia sin estructura", "n0.b7": "Un equipo sobre el terreno desde el primer día, con el nombre y el mensaje de la empresa. Sin oficina, sin contrataciones, sin esperar.", "n0.b8": "Al cerrar la etapa, la empresa sabía a quién llamar, con qué propuesta y por qué canal. Eso es entrar en un mercado.", "n1.h": "De la adopción al valor", "n1.res": "Cómo un equipo de Customer Success pasa de acompañar el uso a defender la renovación.", "n1.firma": "Vex&amp;Co, con Teamcore", "n1.b0": "Teamcore vende software a grandes marcas de consumo masivo en Latinoamérica. Su equipo de Customer Success conoce el producto a fondo. El paso siguiente era otro: que cada conversación con el cliente hablara de su negocio, no de la herramienta.", "n1.b1": "Lo que se juega", "n1.b2": "En software, el contrato se gana una vez y se renueva cada año. La renovación y la ampliación de la cuenta se deciden mucho antes de la fecha: cuando el cliente puede decir, con sus números, qué le aporta lo que compró. Ese es el trabajo de Customer Success.", "n1.b3": "Qué hicimos", "n1.b4": "Un programa a medida, dirigido desde Madrid para un equipo repartido por la región: un lenguaje común para hablar de valor, herramientas para preparar cada cuenta y práctica sobre situaciones reales del propio equipo.", "n1.b5": "Qué se llevó la dirección", "n1.b6": "Un equipo que habla de valor con el cliente. Y, además, una radiografía de cómo trabaja hoy, hecha con sus propios datos, con una lista corta de decisiones para los treinta días siguientes.", "n1.b7": "Formar al equipo y, a la vez, darle a la dirección con qué decidir. Así trabajamos las operaciones.", "n2.h": "Avisar antes de la tormenta", "n2.res": "PrevenMet convierte la previsión del tiempo en un mensaje a la persona que puede evitar el daño.", "n2.firma": "Vex&amp;Co, PrevenMet", "n2.b0": "Toda tormenta avisa antes de llegar. El parte lo ve todo el mundo; casi nadie recibe a tiempo un mensaje que le diga qué hacer con lo suyo. PrevenMet hace eso: cruza el aviso oficial con lo que hay que proteger, decide a quién avisar y cuándo, y lo envía por WhatsApp con la marca de quien da el servicio.", "n2.b1": "Un aviso, muchos negocios", "n2.b2": "Nació para aseguradoras: menos siniestros y un cliente que nota que su seguro le cuida. Y sirve a cualquiera que tenga algo a la intemperie: una compañía de asistencia que refuerza su red antes del pico, una constructora que baja la grúa a tiempo, una cooperativa que salva la cosecha, una flota que cambia la ruta.", "n2.b3": "Medido, no supuesto", "n2.b4": "PrevenMet compara a quienes reciben el aviso con quienes no. El resultado es una cifra de daño evitado, no una impresión.", "n2.b5": "Hecho en casa", "n2.b6": "La idea, el diseño, los datos y el producto son de Vex&amp;Co. Es la misma forma de trabajar que ponemos en los proyectos de nuestros clientes: del problema al producto funcionando.", "la.0": "Quién está detrás de este sitio", "la.f0l": "Titular", "la.f0v": "Hcuadrado SL (nombre comercial: Vex&amp;Co)", "la.f1l": "Domicilio", "la.f1v": "Calle Velayos 16, 28035 Madrid, España", "la.f2l": "Contacto", "la.f2v": "hello@vexandco.com", "la.2": "Para qué sirve este sitio", "la.3": "Este sitio presenta los servicios, los productos y las notas de Vex&amp;Co. Su contenido es informativo: no constituye una oferta vinculante ni un asesoramiento a medida. Cualquier encargo se regula por la propuesta o el contrato que firmemos contigo.", "la.4": "Uso del sitio", "la.5": "Puedes navegar, leer y compartir el contenido libremente. Te pedimos que no lo uses de forma que dañe el sitio, a Vex&amp;Co o a terceros, ni para fines contrarios a la ley.", "la.6": "Propiedad intelectual", "la.7": "Los textos, el diseño, el código y las marcas Vex&amp;Co, PrevenMet y Olweis pertenecen a su titular. Puedes citar las notas indicando la fuente y enlazando a la página original. Para cualquier otro uso, escríbenos.", "la.8": "Las marcas y logotipos de clientes y de otras empresas que aparecen en el sitio pertenecen a sus respectivos titulares.", "la.9": "Responsabilidad", "la.10": "Cuidamos que la información sea correcta y esté al día, pero puede contener errores u omisiones. Los enlaces a sitios de terceros se ofrecen como referencia; no respondemos de su contenido ni de sus políticas.", "la.11": "Ley aplicable", "la.12": "Este aviso se rige por la ley española. Para cualquier controversia serán competentes los juzgados y tribunales de Madrid, salvo que la normativa de consumo establezca otro fuero.", "la.h1": "Aviso legal", "la.lead": "Quién publica este sitio y en qué condiciones puedes usarlo.", "la.fecha": "Última actualización: diciembre de 2026", "lp.0": "Quién es responsable de tus datos", "lp.f0l": "Titular", "lp.f0v": "Hcuadrado SL (nombre comercial: Vex&amp;Co)", "lp.f1l": "Domicilio", "lp.f1v": "Calle Velayos 16, 28035 Madrid, España", "lp.f2l": "Contacto", "lp.f2v": "hello@vexandco.com", "lp.2": "Qué datos tratamos", "lp.3": "Este sitio no tiene formularios, registro ni cuentas de usuario. Solo tratamos los datos que tú nos envías cuando nos escribes: tu nombre, tu correo, tu empresa y lo que nos cuentes en el mensaje.", "lp.4": "Para qué los usamos", "lp.5": "Para responderte y, si lo pides, preparar una propuesta. La base legal es tu propia solicitud y nuestro interés legítimo en atender consultas profesionales. No enviamos comunicaciones comerciales que no hayas pedido y no tomamos decisiones automatizadas sobre ti.", "lp.6": "Cuánto tiempo los guardamos", "lp.7": "Mientras dure la conversación o la relación profesional y, después, el tiempo que la ley exija para atender posibles responsabilidades. Si nos pides que los borremos antes, lo hacemos salvo que una obligación legal lo impida.", "lp.8": "Con quién los compartimos", "lp.9": "No vendemos ni cedemos tus datos. Solo acceden a ellos los proveedores que nos prestan servicio, como el correo electrónico o el alojamiento del sitio, que actúan por encargo nuestro. Si alguno está fuera del Espacio Económico Europeo, la transferencia se hace con las garantías que exige la normativa.", "lp.10": "Tus derechos", "lp.11": "Puedes pedirnos acceso a tus datos, que los corrijamos o los borremos, que limitemos su uso, oponerte a él o llevártelos a otro proveedor. Escribe a hello@vexandco.com y te respondemos en el plazo legal. Si crees que no lo hemos resuelto bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).", "lp.12": "Cookies y datos técnicos", "lp.13": "Este sitio no usa cookies de seguimiento, publicidad ni analítica. Solo guarda en tu propio navegador el idioma que eliges, y ese dato no nos llega. Como cualquier sitio, el proveedor de alojamiento registra datos técnicos de acceso, como la dirección IP, por motivos de seguridad.", "lp.14": "Cambios", "lp.15": "Si cambiamos esta política, publicaremos aquí la versión nueva con su fecha.", "lp.h1": "Política de privacidad", "lp.lead": "Qué datos tuyos tratamos, para qué y cómo ejercer tus derechos. Corto, porque tratamos muy pocos.", "lp.fecha": "Última actualización: diciembre de 2026", "nav.cta": "Hablemos", "cine.h2": "Lo que recomendamos, lo construimos.", "cine.p": "PrevenMet avisa al asegurado antes de la tormenta. Es nuestro: lo diseñamos, lo construimos y lo vendemos nosotros. Así sabemos lo que cuesta llegar a tiempo.", "cine.son": "Ver con sonido", "por.h2": "Por qué Vex&amp;Co.", "por1.h": "Los socios hacen el trabajo.", "por1.p": "No te vendemos el proyecto para pasárselo a un equipo júnior. Quien se sienta contigo el primer día lo lleva hasta el final.", "por2.h": "Trabajamos dentro, no desde fuera.", "por2.p": "Llevamos 9 años como dirección comercial de QUBIK, en cinco mercados, sin sumar un directivo a su nómina.", "por3.h": "Tres formas de empezar.", "por3.p": "Un sprint a precio fijo, dirección por horas o un proyecto en el que compartimos el riesgo contigo.", "por4.h": "Sales con algo funcionando.", "por4.p": "Lo que entregamos son reuniones, clientes y canales en marcha. No un informe."}, "en": {"hero.h1a": "Fewer reports.", "hero.cta": "Tell us the problem", "hero.h1b": "More", "hero.p": "<b>We grow businesses.</b> We open markets and build partner channels for technology, insurance and assistance companies. The partners do the work, inside your company.", "que.h2": "Three ways to work with you.", "q1.h": "Grow", "q1.l": "Sell more, in more places.", "q1.p": "Enter a country. Build a partner channel. Align marketing and sales. Lead your commercial team for as long as you need.", "q2.h": "Run", "q2.l": "Make the company hold its own growth.", "q2.p": "Redesign customer operations. Train the team that looks after accounts. Plan the supply chain. Choose and deploy the right system.", "q3.h": "Build", "q3.l": "What does not exist yet.", "q3.p": "A digital product, a new service for your customers, a business line. We design it, test it and launch it with you.", "p1.p": "Warns policyholders before the storm. Fewer claims for the insurer, less trouble for the customer.", "p2.p": "Guides a family through the paperwork when someone dies.", "eq.h2": "Two partners. <span class=\"tono\">They answer for every project, start to finish.</span>", "s1.exp": "Sales, channels and new markets", "s1.p": "More than 25 years across SAP, Oracle and his own companies in five countries.", "s2.exp": "Insurance, assistance and service operations", "s2.p": "More than 25 years in senior roles in insurance and assistance. Took an operation from 19 to 30+ countries in Africa and opened another from scratch in Malta. Has worked at MAPFRE, AXA and Solera.", "co.h2": "The “&amp; Co” is meant literally. <span class=\"tono\">The specialists who join when the project calls for them.</span>", "co.p": "Not from a database: we have worked with them for years.", "a1.exp": "eCommerce and custom software", "a1.p": "Co-founder of QUBIK Digital. Building QUBIK since 2009.", "a2.exp": "Supply chain, transportation and deployments", "a2.p": "Thirty years across Oracle and NTT DATA.", "a3.exp": "Digital strategy, brand, product and data", "a3.p": "Twenty-plus years of digital projects in more than fifteen countries.", "tr.h2": "Done, not promised.", "t1.g": "From adoption to value.", "t1.p": "A Customer Success team that talks about the client’s business, not the tool. A regional programme for Latin America, run from Madrid.", "t2.cifra": "9 years", "t2.p": "Their fractional CRO since 2017: full commercial leadership without an executive on payroll. Five markets across Spain and Latin America.", "t3.h": "Software consultancy, Latin America to Spain", "t3.g": "13 meetings, no office opened.", "t3.p": "95 target companies and 13 meetings with partners and integrators in three months. The company left with a map of the market, open conversations with decision-makers and a channel to sell through.", "tr.leer": "Read the note", "cta.h2": "Tell us the problem.", "cta.p": "In the first conversation we tell you whether it is for us. Within a week, how we would solve it and with whom.", "cta.pie": "If we are not the right fit, we tell you that same day.", "foot.tag": "The work behind the strategy.", "foot.legal": "Legal notice", "foot.priv": "Privacy", "foot.copy": "© 2026 Vex&amp;Co, Madrid", "nav.notes": "Notes", "n.h1": "What we learn on the job. <span class=\"tono\">Written short.</span>", "n.lead": "No theory: cases, numbers and decisions from real projects.", "n.area.crecer": "Grow", "n.area.operar": "Run", "n.area.construir": "Build", "n.fecha": "December 2026", "n.share": "Share on LinkedIn ↗", "n.cta": "Tell us the problem", "d.ante": "Try it: choose who gets the warning", "d.video": "PrevenMet in two minutes, in Spanish", "d.ej": "Example", "d.alerta": "Official warning, sent under the client’s brand", "n.volver": "All notes", "d0.q": "Insurers", "d0.m": "Amber wind warning tomorrow from 2 to 8 pm in your area. Roll up the awning and bring in anything on the terrace. If something happens, open your claim from here.", "d0.e": "Prevents: the claim, and the call after it", "d1.q": "Assistance companies", "d1.m": "Strong wind tomorrow in Valencia and Castellón. Expect more home call-outs between 2 and 10 pm. Reinforce the repair network in these areas.", "d1.e": "Prevents: a peak with nobody to handle it", "d2.q": "Construction", "d2.m": "Gusts of 90 km/h tomorrow from 2 pm at the Paterna site. Lower the crane and secure the scaffolding before 1 pm. Logged for the deadline extension.", "d2.e": "Prevents: the accident and the late penalty", "d3.q": "Farm cooperatives", "d3.m": "Hail likely tomorrow afternoon on your plots in Requena. Deploy the nets and bring the harvest forward if you can.", "d3.e": "Prevents: a lost harvest", "d4.q": "Fleets and logistics", "d4.m": "Hail tomorrow between 4 and 7 pm on the Zaragoza–Lleida route. Shelter the vehicles or change the departure time.", "d4.e": "Prevents: vehicles off the road and late deliveries", "d5.q": "Property managers", "d5.m": "Heavy rain tonight at your building. Check the drains and close the garage before 9 pm.", "d5.e": "Prevents: a flooded garage", "n0.h": "13 meetings in Spain, without opening an office", "n0.res": "What a company needs to enter a new market, and how it gets it in a first stage.", "n0.firma": "Vex&amp;Co, market entry", "n0.c0": "Months of programme", "n0.c1": "Target companies", "n0.c2": "People contacted", "n0.c3": "Meetings", "n0.b0": "A company entering a new country wants three things, fast: to know whether there is a market for what it sells, to sit down with whoever decides, and not to carry a structure before it sells.", "n0.b1": "That is what a Latin American software consultancy was after when it came to Spain. In the first stage it got all three.", "n0.b2": "A map of the market", "n0.b3": "95 target companies: partners and integrators already selling to its ideal customer. Named, with contacts, in order of priority.", "n0.b4": "Conversations with whoever decides", "n0.b5": "354 people contacted, each with a reason to write. 13 meetings on the table.", "n0.b6": "Presence without structure", "n0.b7": "A team on the ground from day one, under the company’s name and message. No office, no hires, no waiting.", "n0.b8": "By the end of the stage, the company knew whom to call, with what offer and through which channel. That is entering a market.", "n1.h": "From adoption to value", "n1.res": "How a Customer Success team moves from supporting usage to defending the renewal.", "n1.firma": "Vex&amp;Co, with Teamcore", "n1.b0": "Teamcore sells software to major consumer-goods brands across Latin America. Its Customer Success team knows the product inside out. The next step was a different one: for every client conversation to be about the client’s business, not the tool.", "n1.b1": "What is at stake", "n1.b2": "In software, the contract is won once and renewed every year. Renewal and account expansion are decided long before the date: when the client can say, with their own numbers, what they get from what they bought. That is the job of Customer Success.", "n1.b3": "What we did", "n1.b4": "A tailored programme, run from Madrid for a team spread across the region: a shared language for talking about value, tools to prepare each account, and practice on the team’s own real situations.", "n1.b5": "What leadership took away", "n1.b6": "A team that talks value with the client. And, on top of that, a clear picture of how it works today, built on its own data, with a short list of decisions for the next thirty days.", "n1.b7": "Train the team and, at the same time, give leadership what it needs to decide. That is how we work on operations.", "n2.h": "A warning before the storm", "n2.res": "PrevenMet turns the weather forecast into a message to the person who can prevent the damage.", "n2.firma": "Vex&amp;Co, PrevenMet", "n2.b0": "Every storm gives notice before it arrives. Everyone sees the forecast; almost nobody gets, in time, a message telling them what to do about what is theirs. PrevenMet does that: it matches the official warning with what needs protecting, decides whom to warn and when, and sends it over WhatsApp under the brand of whoever provides the service.", "n2.b1": "One warning, many businesses", "n2.b2": "It was born for insurers: fewer claims and a customer who feels looked after. And it serves anyone with something out in the open: an assistance company reinforcing its network before the peak, a builder lowering the crane in time, a cooperative saving the harvest, a fleet changing its route.", "n2.b3": "Measured, not assumed", "n2.b4": "PrevenMet compares those who get the warning with those who do not. The result is a figure for damage avoided, not an impression.", "n2.b5": "Built in-house", "n2.b6": "The idea, the design, the data and the product are Vex&amp;Co’s. It is the same way of working we bring to our clients’ projects: from the problem to a working product.", "la.0": "Who is behind this site", "la.f0l": "Owner", "la.f0v": "Hcuadrado SL (trading as Vex&amp;Co)", "la.f1l": "Registered address", "la.f1v": "Calle Velayos 16, 28035 Madrid, Spain", "la.f2l": "Contact", "la.f2v": "hello@vexandco.com", "la.2": "What this site is for", "la.3": "This site presents the services, products and notes of Vex&amp;Co. Its content is for information only: it is not a binding offer or tailored advice. Any engagement is governed by the proposal or contract we sign with you.", "la.4": "Use of the site", "la.5": "You may browse, read and share the content freely. Please do not use it in ways that harm the site, Vex&amp;Co or third parties, or for unlawful purposes.", "la.6": "Intellectual property", "la.7": "The texts, design, code and the Vex&amp;Co, PrevenMet and Olweis brands belong to their owner. You may quote the notes if you credit the source and link to the original page. For any other use, write to us.", "la.8": "Client and third-party brands and logos shown on the site belong to their respective owners.", "la.9": "Liability", "la.10": "We take care to keep the information accurate and current, but it may contain errors or omissions. Links to third-party sites are provided for reference; we are not responsible for their content or policies.", "la.11": "Governing law", "la.12": "This notice is governed by Spanish law. Any dispute will be heard by the courts of Madrid, unless consumer law provides otherwise.", "la.h1": "Legal notice", "la.lead": "Who publishes this site and on what terms you may use it.", "la.fecha": "Last updated: December 2026", "lp.0": "Who is responsible for your data", "lp.f0l": "Owner", "lp.f0v": "Hcuadrado SL (trading as Vex&amp;Co)", "lp.f1l": "Registered address", "lp.f1v": "Calle Velayos 16, 28035 Madrid, Spain", "lp.f2l": "Contact", "lp.f2v": "hello@vexandco.com", "lp.2": "What data we process", "lp.3": "This site has no forms, sign-up or user accounts. We only process the data you send us when you write to us: your name, your email, your company and whatever you tell us in the message.", "lp.4": "What we use it for", "lp.5": "To reply to you and, if you ask, prepare a proposal. The legal basis is your own request and our legitimate interest in handling professional enquiries. We do not send marketing you have not asked for and we make no automated decisions about you.", "lp.6": "How long we keep it", "lp.7": "For as long as the conversation or professional relationship lasts and, afterwards, for the time the law requires to address possible liabilities. If you ask us to delete it sooner, we will unless a legal obligation prevents it.", "lp.8": "Who we share it with", "lp.9": "We do not sell or hand over your data. It is only accessed by the providers that serve us, such as email or site hosting, acting on our behalf. If any of them is outside the European Economic Area, the transfer is made with the safeguards the law requires.", "lp.10": "Your rights", "lp.11": "You can ask us for access to your data, to correct or delete it, to restrict its use, to object to it or to take it to another provider. Write to hello@vexandco.com and we will reply within the legal deadline. If you think we have not handled it properly, you can complain to the Spanish Data Protection Agency (aepd.es).", "lp.12": "Cookies and technical data", "lp.13": "This site uses no tracking, advertising or analytics cookies. It only stores the language you choose in your own browser, and that never reaches us. As with any site, the hosting provider logs technical access data, such as IP address, for security reasons.", "lp.14": "Changes", "lp.15": "If we change this policy, we will publish the new version here with its date.", "lp.h1": "Privacy policy", "lp.lead": "What data of yours we process, what for and how to exercise your rights. Short, because we process very little.", "lp.fecha": "Last updated: December 2026", "nav.cta": "Let's talk", "cine.h2": "What we recommend, we build.", "cine.p": "PrevenMet warns policyholders before the storm. It is ours: we design it, build it and sell it ourselves. That is how we know what it takes to ship on time.", "cine.son": "Watch with sound (in Spanish)", "por.h2": "Why Vex&amp;Co.", "por1.h": "The partners do the work.", "por1.p": "We don't sell you the project and hand it to a junior team. Whoever sits down with you on day one sees it through to the end.", "por2.h": "We work inside, not from outside.", "por2.p": "For 9 years we have been QUBIK's sales leadership, across five markets, without adding an executive to their payroll.", "por3.h": "Three ways to start.", "por3.p": "A fixed-price sprint, fractional leadership, or a project where we share the risk with you.", "por4.h": "You leave with something working.", "por4.p": "What we deliver is meetings, customers and channels up and running. Not a report."}};
   var root=document.documentElement; root.classList.add('js');
   var META={es:{t:root.getAttribute('data-t-es'),d:root.getAttribute('data-d-es')},en:{t:root.getAttribute('data-t-en'),d:root.getAttribute('data-d-en')}};
   function set(lang){
@@ -411,25 +329,15 @@ nav{display:flex;align-items:center;gap:var(--s6);font-size:14px}
   });
   /* ---- movimiento ---- */
   var quieto=/static/.test(location.hash)||matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var CINTA={es:['Crecer','Operar','Construir','Ventas','Canales de socios','Mercados nuevos','Customer Success','Operaciones','Productos propios'],
-             en:['Grow','Operate','Build','Sales','Partner channels','New markets','Customer Success','Operations','Our own products']};
-  var hero=document.querySelector('.hero.vivo');
-  if(hero){
-    var ci=document.createElement('div'); ci.className='cinta'; ci.setAttribute('aria-hidden','true');
-    hero.parentNode.insertBefore(ci,hero.nextSibling);
-    var pinta=function(){var w=CINTA[root.lang]||CINTA.es,h=w.map(function(x){return '<span>'+x+'</span><i>&amp;</i>'}).join('');ci.innerHTML='<div class="cinta-in">'+h+h+'</div>'};
-    pinta(); new MutationObserver(pinta).observe(root,{attributes:true,attributeFilter:['lang']});
-  }
-  if(!quieto&&'IntersectionObserver' in window){
+  if(!quieto){
     root.classList.add('mov');
     var bar=document.createElement('div');bar.className='avance';document.body.appendChild(bar);
-    var cab=document.querySelector('.cab'),fr=document.querySelector('.franja'),last=0,tick=false;
+    var cab=document.querySelector('.cab'),last=0,tick=false;
     var paso=function(){
       tick=false;
       var y=window.pageYOffset,max=document.documentElement.scrollHeight-innerHeight;
       bar.style.transform='scaleX('+(max>0?Math.min(1,y/max):0)+')';
       if(cab){cab.classList.toggle('chica',y>40);cab.classList.toggle('fuera',y>last&&y>420);}
-      if(fr){var r=fr.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){var p=(r.top+r.height/2-innerHeight/2)/innerHeight;fr.style.setProperty('--py',(-12-p*10)+'%')}}
       last=y;
     };
     addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(paso)}},{passive:true});
